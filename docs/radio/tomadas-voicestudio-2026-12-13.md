@@ -422,3 +422,7 @@ O histórico confirma os perfis, textos de entrada e 92.69 segundos de locução
 | OFF 4 | `5b6db180.wav` | 12.07 | A consumidora escolheu um pacote mais caro que as outras opções oferecidas pelo estabelecimento. O serviço incluía música ao vivo, entrada, prato principal e sobremesa. |
 | OFF 5 | `e903830a.wav` | 14.07 | A autora da ação alegou que nenhuma das promessas foi cumprida. Segundo ela, os itens do cardápio anunciado não foram servidos, não havia bebidas disponíveis e o casal ficou sem atendimento efetivo. |
 | OFF 6 | `063f6138.wav` | 15.35 | Ainda segundo a consumidora, os próprios funcionários apontaram a ausência da cozinheira e a falta de insumos como causas do problema. A gerente precisou ajudar na cozinha para tentar suprir a falta da profissional. |
+
+### Atribuição do B6 de 04/12
+
+Samuel apresenta e Lívia lê a reportagem. O valor de R$ 2.315.558,49 é a proposta inicial, igual ao orçamento estimado. A empresa foi convocada em 22 de setembro e tinha até as nove horas do dia seguinte para apresentar documentos. Distinguir os pedidos da empresa da conclusão da sentença, que não reconheceu ilegalidade comprovada.
