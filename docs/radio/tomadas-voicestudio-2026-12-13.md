@@ -272,3 +272,7 @@ O histórico confirma os perfis, textos de entrada e 78.14 segundos de locução
 | OFF 3 | `341b270c.wav` | 7.11 | As duas quantias eram destinadas à subsistência. O colegiado acolheu o argumento das recorrentes. |
 | OFF 4 | `03e08dbb.wav` | 15.75 | Segundo a decisão, o artigo oitocentos e trinta e três do Código de Processo Civil protege da penhora os salários e outras verbas destinadas ao sustento do devedor e de sua família, ressalvadas as exceções previstas em lei. |
 | OFF 5 | `b25eaf2c.wav` | 15.91 | A relatoria destacou que os recursos servem para custear necessidades básicas. A natureza alimentar das verbas, os baixos valores bloqueados e a ausência de demonstração de fraude ou abuso justificam a retirada da penhora. |
+
+### Atribuição do B10 de 03/12
+
+Samuel apresenta e Lívia lê a reportagem. A plataforma voltou a qualificar a conta antes da sentença. Não atribuir ao juízo uma ordem de reativação nem tratar a alegação de conteúdo não original como fato comprovado. A condenação mencionada é de R$ 3 mil por danos morais.
