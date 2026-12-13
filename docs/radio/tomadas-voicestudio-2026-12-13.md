@@ -487,3 +487,17 @@ Samuel apresenta e Lívia lê a reportagem. A decisão manteve a negativa de sus
 ### Atribuição do B10 de 04/12
 
 Lívia apresenta e Leonardo lê o comunicado do Tribunal Regional Eleitoral. O feriado forense foi transferido de 8 para 7 de dezembro. Manter a referência à Portaria Conjunta PRES/CRE nº 15/2026 e o alcance da suspensão. O B11 identifica o TRT no corpo, apesar da indicação TRE no título do arquivo.
+
+### B9 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 92.21 segundos de locução bruta. O reconhecimento confundiu demissão com admissão no OFF 1. A alternativa de Lívia `2dba4800.wav` (15,23 s) recuperou a demissão e a rejeição do pedido na transcrição. Conferir por escuta a abertura, o OFF 1 e a discussão sobre autenticidade das provas. Texto alternativo — A terceira Câmara Cível do Tribunal de Justiça do Rio Grande do Norte manteve a sentença da Vara Única de Martins. O professor municipal havia pedido, em mandado de segurança, a suspensão dos efeitos da demissão. A Justiça rejeitou o pedido. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `8fc1f17e.wav` | 7.07 | Justiça mantém demissão de professor denunciado por enviar mensagens de cunho sexual a uma aluna. |
+| OFF 1 | `ac1e82ff.wav` | 16.87 | A terceira Câmara Cível do Tribunal de Justiça do Rio Grande do Norte manteve uma sentença da Vara Única de Martins. Em mandado de segurança, a Justiça negou o pedido de suspensão dos efeitos do ato administrativo que determinou a demissão de um professor municipal. |
+| OFF 2 | `3364072a.wav` | 11.67 | O professor foi denunciado por enviar mensagens de cunho sexual a uma aluna menor de idade. No recurso, ele alegou que havia irregularidades no processo administrativo disciplinar. |
+| OFF 3 | `eb06ba9b.wav` | 13.19 | Segundo a defesa, a penalidade foi baseada em capturas de tela de conversas de WhatsApp sem comprovação de autenticidade e sem respeito à cadeia de custódia. Para o recorrente, isso tornaria a prova ilícita. |
+| OFF 4 | `c568aece.wav` | 13.31 | O colegiado destacou que a discussão sobre a autenticidade das capturas de tela e uma eventual violação da cadeia de custódia exige uma análise aprofundada das provas, incompatível com essa fase do processo. |
+| OFF 5 | `32de9224.wav` | 11.79 | Segundo a decisão, em regra, cabe ao Judiciário verificar a legalidade do processo administrativo disciplinar e o respeito ao devido processo legal, ao contraditório e à ampla defesa. |
+| OFF 6 | `1a633e3e.wav` | 18.31 | O Judiciário não pode substituir a administração na avaliação das provas, salvo em caso de ilegalidade ou arbitrariedade manifesta. A decisão também aponta que o histórico funcional favorável e a natureza alimentar da remuneração não bastam para autorizar a reintegração por liminar. |
