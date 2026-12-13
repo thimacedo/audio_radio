@@ -304,3 +304,7 @@ O histórico confirma os perfis, textos de entrada e 89.09 segundos de locução
 | OFF 4 | `49ba6bcb.wav` | 13.35 | A conta voltou a ser qualificada para o programa em quatro de agosto de dois mil e vinte e seis. Como a situação foi regularizada antes da sentença, a Justiça considerou que o pedido de reativação perdeu o objeto. |
 | OFF 5 | `fabf3c88.wav` | 16.15 | Permaneceram em análise os pedidos relacionados aos prejuízos financeiros e aos danos morais. A juíza Welma Maria Ferreira de Menezes aplicou o Código de Processo Civil, segundo o qual cada parte deve apresentar as provas que sustentam suas alegações. |
 | OFF 6 | `60f9089f.wav` | 17.83 | Na prática, cabia à plataforma demonstrar o fato que teria justificado a retirada da criadora do programa de remuneração. A magistrada destacou que a plataforma tem liberdade para estabelecer critérios de participação e excluir usuários que efetivamente descumpram as regras. |
+
+### Atribuição do B12 de 03/12
+
+Leonardo apresenta e Samuel lê a reportagem. O B12 acompanha a homenagem na retirada dos kits em 04/12. Os B3 e B4 da pasta de 04/12 cobrem a corrida de 05/12 e seu encerramento. Manter os três registros separados. O prazo de retirada já passou, por isso identificar a data e preservar esta edição como arquivo histórico.
