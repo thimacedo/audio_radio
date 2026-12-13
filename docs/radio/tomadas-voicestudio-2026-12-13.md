@@ -583,3 +583,7 @@ O histórico confirma os perfis, textos de entrada e 87.85 segundos de locução
 | OFF 4 | `139eb1cd.wav` | 14.11 | A juíza aplicou o artigo dezoito do Código de Defesa do Consumidor. A norma estabelece que os fornecedores respondem solidariamente pelos vícios de qualidade que tornam os produtos impróprios ou inadequados ao consumo. |
 | OFF 5 | `86767f06.wav` | 11.71 | Se o problema não for resolvido no prazo de trinta dias, o consumidor pode exigir a substituição do produto, a devolução imediata da quantia paga ou o abatimento proporcional do preço. |
 | OFF 6 | `999caa58.wav` | 17.39 | Quanto aos danos morais, a sentença considerou que o caso foi além de um atendimento malsucedido. Para a Justiça, o conjunto de dificuldades enfrentadas pelo cliente para solucionar o defeito de um produto novo ultrapassou o mero aborrecimento e justificou a indenização. |
+
+### Atribuição do B2 de 08/12
+
+Lívia apresenta e Leonardo lê a reportagem sobre a seleção da Vara Única de Monte Alegre. A edição de 4 de dezembro do Diário de Justiça eletrônico divulgou o edital. O prazo de um ano começa na homologação. Não fixar data final nem anunciar convocação imediata.
