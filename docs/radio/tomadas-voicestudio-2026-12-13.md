@@ -445,3 +445,18 @@ O histórico confirma os perfis, textos de entrada e 99.44 segundos de locução
 ### Atribuição do B7 de 04/12
 
 Lívia apresenta e Leonardo lê a reportagem. O roteiro cita o artigo 147, mas descreve a perseguição reiterada, tipificada no artigo 147-A. Sem o inteiro teor da sentença, a versão de trabalho preserva a descrição do crime e omite a numeração. Conferir o aumento de seis para nove meses e de dez para quinze dias-multa. A indenização de R$ 5 mil por danos morais é separada da pena.
+
+### B7 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 96.48 segundos de locução bruta. O reconhecimento automático recuperou a indenização de cinco mil reais, os anos de 2022 e 2023 e o aumento de seis para nove meses e de dez para quinze dias-multa. Conferir por escuta o nome do juizado no OFF 1, a descrição dos bloqueios no OFF 4 e a expressão “aumento de metade” no OFF 7. A transcrição isolada não comprova erro de locução. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `2dd43f22.wav` | 4.19 | Homem é condenado por perseguir a ex-companheira em Parnamirim. |
+| OFF 1 | `f6986542.wav` | 15.51 | O Juizado da Violência Doméstica e Familiar contra a Mulher da Comarca de Parnamirim condenou um homem a nove meses de reclusão, inicialmente em regime aberto, pelo crime de perseguição contra a ex-companheira. |
+| OFF 2 | `92b3d219.wav` | 6.91 | O condenado também deverá pagar à vítima uma indenização de cinco mil reais por danos morais. |
+| OFF 3 | `93e199e5.wav` | 16.39 | Segundo os autos, entre outubro de dois mil e vinte e dois e fevereiro de dois mil e vinte e três, após o fim do relacionamento, o homem passou a perseguir a ex-companheira por meio de mensagens, redes sociais, ligações e cartas. |
+| OFF 4 | `5a3d90e1.wav` | 17.43 | A vítima bloqueou diversos perfis e números telefônicos, mas novos contatos continuaram a ser criados. Diante da perturbação constante, ela mudou o número de telefone. Ainda assim, o acusado conseguiu entrar em contato por outros meios. |
+| OFF 5 | `e494d282.wav` | 9.55 | Testemunhas reforçaram os relatos da vítima. O próprio réu confirmou o relacionamento e admitiu os fatos descritos na denúncia. |
+| OFF 6 | `a12276b8.wav` | 11.99 | O Código Penal considera crime perseguir alguém de forma reiterada, por qualquer meio, quando a conduta invade ou perturba a liberdade ou a privacidade da pessoa. |
+| OFF 7 | `08a3300f.wav` | 14.51 | Inicialmente, a pena foi fixada em seis meses de reclusão e dez dias-multa. Com o aumento de metade previsto para o caso, a pena final foi de nove meses de reclusão e quinze dias-multa, em regime aberto. |
