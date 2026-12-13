@@ -565,3 +565,7 @@ O histórico confirma os perfis, textos de entrada e 91.21 segundos de locução
 | OFF 4 | `209f573c.wav` | 18.19 | A rapidez na análise dos pedidos é importante diante dos riscos à integridade física e psicológica das vítimas. No mesmo período, a Justiça negou setenta e oito mil novecentos e quarenta pedidos, o equivalente a onze vírgula nove por cento do total. |
 | OFF 5 | `2d6844bf.wav` | 16.23 | Segundo o conselho, cinquenta e cinco por cento das solicitações foram analisadas no mesmo dia e outros trinta e dois por cento em até um dia. No total, oitenta e sete por cento receberam resposta em até vinte e quatro horas. |
 | OFF 6 | `42cd8fec.wav` | 7.99 | O tempo médio de análise de todos os pedidos foi de dois dias. Em dois mil e vinte, a média era de quatorze dias. |
+
+### Atribuição do B1 de 08/12
+
+Samuel apresenta e Lívia lê a reportagem sobre a decisão de Santa Cruz. Não há áudio na pasta diária nem master de 08/12 na pasta de entrega. O valor de R$ 3.158 corresponde à compra e à restituição integral. O roteiro não informa o valor da indenização por danos morais. Conferir o artigo 18 e o prazo de 30 dias.
