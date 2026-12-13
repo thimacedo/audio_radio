@@ -673,3 +673,17 @@ O histórico confirma os perfis, textos de entrada e 96.21 segundos de locução
 ### Atribuição do B7 de 08/12
 
 Samuel apresenta e Lívia lê a reportagem. A lista identifica duas magistradas e um servidor. Completar a data truncada “8/” como 8 de dezembro, terça-feira, com base na pasta e na data do roteiro. Separar cada homenageado e a respectiva medalha para revisão.
+
+### B7 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 76.45 segundos de locução bruta. A transcrição recuperou 8 de dezembro, mas o OFF 2 retornou em outro alfabeto apesar do parâmetro de idioma português. A alternativa de Lívia `aa2c0b50.wav` (6,27 s) recuperou a identificação da medalha. Conferir por escuta os nomes de Martha Danyelle, Sulamita Pacheco e Francisco Chibério da Silva Júnior e suas respectivas honrarias. Texto alternativo — A Medalha do Mérito Social Maria do Céu Fernandes foi entregue à desembargadora Martha Danyelle. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `74434250.wav` | 9.35 | Duas magistradas e um servidor do Tribunal de Justiça recebem medalhas de mérito da Assembleia Legislativa do Rio Grande do Norte. |
+| OFF 1 | `7012e2b0.wav` | 13.31 | A Assembleia Legislativa do Rio Grande do Norte homenageou duas magistradas e um servidor do Tribunal de Justiça do estado na sessão solene de entrega da Medalha do Mérito, nesta terça-feira, oito de dezembro. |
+| OFF 2 | `18fb2802.wav` | 5.99 | A desembargadora Martha Danyelle recebeu a Medalha do Mérito Social Maria do Céu Fernandes. |
+| OFF 3 | `e7607d5b.wav` | 4.95 | A juíza Sulamita Pacheco foi agraciada com a Medalha do Mérito Legislativo. |
+| OFF 4 | `0d10a685.wav` | 6.59 | O servidor Francisco Chibério da Silva Júnior recebeu a Medalha em Direitos Humanos Marcos Dionísio. |
+| OFF 5 | `41e1e057.wav` | 18.35 | Considerada a mais alta honraria do Parlamento potiguar, a Medalha do Mérito contempla oito categorias. Reconhece serviços prestados à sociedade nas áreas legislativa, cultural, social, educacional e esportiva, além dos direitos humanos, da segurança pública e do trabalho voluntário. |
+| OFF 6 | `d34d61f5.wav` | 17.91 | Ao conduzir a solenidade, o presidente da Assembleia Legislativa, deputado Ezequiel Ferreira, destacou que a homenagem celebra as conquistas de uma vida inteira. O reconhecimento valoriza essas trajetórias e inspira novas gerações a trabalhar pelo futuro do Rio Grande do Norte. |
