@@ -691,3 +691,17 @@ O histórico confirma os perfis, textos de entrada e 76.45 segundos de locução
 ### Atribuição do B8 de 08/12
 
 Lívia apresenta e Leonardo lê a reportagem. Distinguir a denúncia por peculato da condenação em primeira instância por peculato culposo e da absolvição pela Câmara Criminal. O recebimento do valor em outubro de 2011 aparece como alegação. Conferir a pronúncia de Assú.
+
+### B8 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 107.61 segundos de locução bruta. A transcrição recuperou o ano de 2011, os recursos da defesa e do Ministério Público e a insuficiência de elementos nas duas modalidades. Houve divergências em “absolve”, “Terceira Vara da Comarca de Assú”, “peculato culposo” e “condenação”. Conferir esses trechos por escuta, em especial a abertura e os OFFs 2, 5 e 6. Não inferir erro de fala só pela transcrição. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `4cadba83.wav` | 7.23 | Tribunal de Justiça do Rio Grande do Norte absolve policial civil acusado de se apropriar de dinheiro de fiança. |
+| OFF 1 | `a40c7c34.wav` | 13.43 | A Câmara Criminal do Tribunal de Justiça do Rio Grande do Norte absolveu um policial civil acusado de se apropriar de dinheiro recebido para pagamento de fiança na delegacia de Assú. |
+| OFF 2 | `e12e8a5e.wav` | 18.67 | O colegiado concluiu que não havia provas suficientes de que o servidor tivesse se apropriado do valor. Também entendeu que a conduta descrita na sentença de primeira instância não preenchia os requisitos para caracterizar o crime de peculato culposo. |
+| OFF 3 | `708a8b9a.wav` | 15.51 | O caso teve origem em outubro de dois mil e onze. Na época, o policial trabalhava como escrivão da Polícia Civil em Assú e teria recebido de familiares de um preso uma quantia em dinheiro para o pagamento de fiança. |
+| OFF 4 | `ee10a4f9.wav` | 15.87 | Na denúncia, o Ministério Público atribuiu ao servidor o crime de peculato. Esse crime ocorre quando um funcionário público se apropria de dinheiro ou bens, ou faz o desvio desses recursos, em razão do cargo que ocupa. |
+| OFF 5 | `c706f9d9.wav` | 20.23 | A terceira Vara da Comarca de Assú afastou a acusação de apropriação intencional e condenou o policial por peculato culposo. Nessa modalidade, a negligência do servidor contribui para o crime praticado por outra pessoa. A pena foi substituída por uma restritiva de direitos. |
+| OFF 6 | `87e1dd74.wav` | 16.67 | Tanto a defesa quanto o Ministério Público recorreram da sentença. Ao analisar os recursos, a Câmara Criminal concluiu que não havia elementos suficientes para sustentar a condenação em nenhuma das duas modalidades do crime. |
