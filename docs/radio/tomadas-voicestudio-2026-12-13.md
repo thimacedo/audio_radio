@@ -355,3 +355,7 @@ O histórico confirma os perfis, textos de entrada e 86.36 segundos de locução
 | OFF 4 | `b6c447be.wav` | 12.91 | O magistrado destacou a contribuição do grupo para ampliar a capacidade de julgamento. A equipe realizou vinte e sete sessões, cerca de trinta e oito por cento dos júris do mês. |
 | OFF 5 | `175c3b17.wav` | 17.06 | Entre os resultados divulgados, quarenta e sete por cento do total de processos pautados terminaram em condenação e vinte e sete por cento em absolvição. Houve desclassificação em cinco por cento e resultado misto em três por cento. |
 | OFF 6 | `30480d02.wav` | 5.03 | Do total de sessões previstas, nove por cento não foram realizadas. |
+
+### Atribuição do B2 de 04/12
+
+Leonardo apresenta e Samuel lê a reportagem sobre a pesquisa do Conselho Nacional de Justiça. Preservar o prazo de 21 de dezembro de 2026 e o alcance do estudo sobre quem exerce ou exerceu a magistratura. Manter a identificação do Departamento de Pesquisas Judiciárias.
