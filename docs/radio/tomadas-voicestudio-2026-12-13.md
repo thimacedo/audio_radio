@@ -602,3 +602,16 @@ O histórico confirma os perfis, textos de entrada e 36.48 segundos de locução
 ### Atribuição do B3 de 08/12
 
 Leonardo apresenta e Samuel lê o boletim sobre o Prêmio Maria Socorro Pinto de Oliveira. O deferimento das inscrições não equivale a aprovação ou classificação das propostas. A publicação ocorreu em 4 de dezembro e o prazo para contestação terminou no dia 10. Preservar a referência histórica e conferir a grafia de comitevf@tjrn.jus.br em tomada separada.
+
+### B3 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 63.86 segundos de locução bruta. O reconhecimento recuperou a distinção entre deferimento e aprovação e o dia 10. Conferir por escuta o nome do prêmio e o e-mail comitevf@tjrn.jus.br. Nem o OFF 4 nem a alternativa soletrada `dbb10378.wav` (Samuel, 7,27 s) tiveram o endereço recuperado integralmente. Não liberar sem verificar se todos os caracteres foram pronunciados. Texto alternativo — Anote o endereço. Cê, ó, eme, i, tê, ê, vê, efe. Arroba, tê, jota, erre, ene. Ponto, jota, u, esse. Ponto, bê, erre. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `b6baaeb7.wav` | 9.03 | Tribunal de Justiça do Rio Grande do Norte divulga as inscrições deferidas para o Prêmio Maria Socorro Pinto de Oliveira. |
+| OFF 1 | `83db54ac.wav` | 15.59 | A comissão avaliadora da terceira edição do Prêmio Maria Socorro Pinto de Oliveira divulgou o resultado da análise das inscrições. O prêmio é do Comitê de Valorização Feminina do Poder Judiciário do Rio Grande do Norte. |
+| OFF 2 | `f97f22ce.wav` | 14.39 | O documento foi publicado no Diário da Justiça eletrônico em quatro de dezembro. Mesmo com a inscrição deferida, a comissão pode exigir documentos que comprovem as informações das propostas inscritas. |
+| OFF 3 | `6b9fa584.wav` | 8.63 | O prazo para contestar o resultado vai até o dia dez de dezembro. Os candidatos devem encaminhar a solicitação por e-mail. |
+| OFF 4 | `fc5b5632.wav` | 5.35 | O endereço é comitê vê efe, arroba tê jota erre ene, ponto jus, ponto bê erre. |
+| OFF 5 | `0ba37e0d.wav` | 10.87 | O deferimento da inscrição não significa que a proposta de intervenção foi aprovada ou classificada. As propostas ainda serão avaliadas pela comissão. |
