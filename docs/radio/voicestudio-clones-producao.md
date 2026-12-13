@@ -1,15 +1,15 @@
 # Produção de locuções faltantes com VoiceStudio: regra operacional
 
-**Origem:** orientação do produtor técnico em 12/12/2026 e histórico de operação. **Estado:** procedimento definido; execução e disponibilidade do serviço ainda não verificadas nesta sessão.
+**Atualização de 13/12/2026.** Síntese testada com os três perfis locais. Consulte o [passo a passo do VoiceStudio](voicestudio-passo-a-passo.md) para preparar a fila, gerar, conferir, retomar e entregar.
 
 ## Ferramenta e perfis
 VoiceStudio local: `http://127.0.0.1:3900/v1`; integração MCP historicamente configurada em `/mcp/`. O endereço `127.0.0.1` só funciona na **máquina onde o serviço roda**, não em outras estações. Não publicar a API sem autenticação/rede privada.
 
 | Perfil de voz | Identificação | ID do clone | Regra |
 |---|---|---|---|
-| Leonardo | Leonardo Almeida | Confirmar na API local | Trechos cuja locução original ou atribuição aprovada seja Leonardo |
-| Lívia | Lívia Rodrigues | Confirmar na API local | Trechos cuja locução original ou atribuição aprovada seja Lívia |
-| Samuel | Samuel Ferreira | `8e25cb9a` (registro histórico; revalidar) | Trechos cuja locução original ou atribuição aprovada seja Samuel |
+| Leonardo | Leonardo Almeida | `db6f9615` | Trechos cuja locução original ou atribuição aprovada seja Leonardo |
+| Lívia | Lívia Rodrigues | `d019eedb` | Trechos cuja locução original ou atribuição aprovada seja Lívia |
+| Samuel | Samuel Ferreira | `8e25cb9a` (referência curta v02) | Trechos cuja locução original ou atribuição aprovada seja Samuel |
 
 **Não dividir por rodízio cego.** Distribuir entre os três clones conforme identidade vocal do episódio, papel editorial e roteiro aprovado. Para boletins novos sem voz definida, a distribuição de carga só ocorre após atribuição editorial registrada.
 
