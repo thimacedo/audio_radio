@@ -727,3 +727,7 @@ O histórico confirma os perfis, textos de entrada e 102.77 segundos de locuçã
 ### Atribuição do B10 de 08/12
 
 Samuel apresenta e Lívia relata o furto em Ielmo Marinho. A condenação recai sobre o adulto. O outro envolvido tinha 17 anos à época. Não identificar o adolescente.
+
+### Atribuição do B11 de 08/12
+
+Lívia apresenta e Leonardo lê a decisão de Currais Novos. A Justiça negou os pedidos contra a loja de departamentos. Não confundir com o B12.
