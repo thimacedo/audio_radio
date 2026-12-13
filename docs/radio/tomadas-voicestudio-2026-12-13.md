@@ -709,3 +709,17 @@ O histórico confirma os perfis, textos de entrada e 107.61 segundos de locuçã
 ### Atribuição do B9 de 08/12
 
 Leonardo apresenta e Samuel lê a reportagem. O recurso foi acolhido apenas quanto ao celular, que deve ser devolvido. Manter a condenação a pouco mais de sete anos, o regime inicialmente fechado e os 729 dias-multa. Atribuir os relatos da abordagem aos depoimentos e a conclusão jurídica ao colegiado.
+
+### B9 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 102.77 segundos de locução bruta. A transcrição recuperou a pena de pouco mais de sete anos, o regime inicialmente fechado, os 729 dias-multa e a devolução do celular. Conferir por escuta “zona oeste de Natal”, “Travessa Alicante”, o ano de 2025 e os argumentos da defesa no OFF 4. O ano apareceu fragmentado como “2020 e 5”. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `7413312b.wav` | 8.39 | Tribunal de Justiça do Rio Grande do Norte confirma condenação por tráfico de drogas no bairro de Felipe Camarão. |
+| OFF 1 | `4d219a4b.wav` | 16.19 | A Câmara Criminal do Tribunal de Justiça do Rio Grande do Norte confirmou a condenação de um homem a pouco mais de sete anos de prisão, em regime inicialmente fechado, por tráfico de drogas em Felipe Camarão, na zona oeste de Natal. |
+| OFF 2 | `19ce0749.wav` | 15.43 | A condenação também prevê o pagamento de setecentos e vinte e nove dias-multa. O colegiado acolheu o recurso da defesa apenas para afastar a ordem de destruição de um celular. O aparelho deverá ser devolvido ao acusado. |
+| OFF 3 | `e4678de3.wav` | 16.19 | Segundo a denúncia, o homem foi abordado na Travessa Alicante em dezessete de dezembro de dois mil e vinte e cinco. Ele transportava e mantinha armazenadas, de acordo com a acusação, substâncias entorpecentes destinadas à venda. |
+| OFF 4 | `e46ab2e6.wav` | 13.27 | A defesa questionou a legalidade das buscas pessoal e domiciliar, alegou irregularidades na preservação das provas e pediu a absolvição por falta de elementos que comprovassem o crime. |
+| OFF 5 | `cdc236a8.wav` | 15.31 | De acordo com os depoimentos dos policiais, o acusado mudou bruscamente de direção ao perceber a aproximação da viatura e tentou entrar em uma residência. Os agentes o interceptaram antes que ele entrasse no imóvel. |
+| OFF 6 | `49f14510.wav` | 17.99 | Durante a revista, os policiais encontraram uma porção de cocaína no bolso da bermuda do acusado. Para a Câmara Criminal, a reação descrita pelos agentes ultrapassou uma suspeita genérica e forneceu elementos objetivos para justificar a busca pessoal. |
