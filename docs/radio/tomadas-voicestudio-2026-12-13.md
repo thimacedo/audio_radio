@@ -152,3 +152,17 @@ O histórico confirma os perfis, textos de entrada e 90.17 segundos de locução
 ### Atribuição do B3 de 03/12
 
 Leonardo apresenta e Samuel lê a reportagem sobre ICMS. Não há áudio na pasta diária nem master correspondente na pasta de entrega. Atribuir à empresa a alegação de retenção desde 7 de junho de 2026. O roteiro não informa o resultado do recurso nem ordem específica de liberação. Manter a distinção entre a alegação e a fundamentação da decisão.
+
+### B3 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 90.28 segundos de locução bruta. O reconhecimento do OFF 3 indicou 2016 e inverteu a condição de pagamento. Samuel gravou duas alternativas sequenciais para substituir esse bloco, `4566eb12.wav` (8,87 s) e `2523667b.wav` (7,39 s). A segunda frase recuperou a exigência de pagamento antecipado. Na primeira, o mês e a pronúncia de NIF Caraú continuam incertos. Conferir por escuta a data de 7 de junho de 2026 e o nome do posto. Não concatenar as duas versões. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `b1f5fd9b.wav` | 4.66 | Justiça debate retenção de mercadoria para cobrança de I C M S. |
+| OFF 1 | `4a80d7fb.wav` | 14.79 | A terceira Câmara Cível do Tribunal de Justiça do Rio Grande do Norte voltou a debater se a fiscalização estadual pode reter a mercadoria e o veículo transportador até o pagamento do I C M S exigido na operação. |
+| OFF 2 | `daeeae53.wav` | 12.43 | O debate ocorreu no julgamento de um recurso de uma empresa especializada em segurança patrimonial, portaria, limpeza e zeladoria, com atuação em diversos estados do Brasil. |
+| OFF 3 | `8263a7ec.wav` | 13.79 | A empresa sustentou que os bens permaneciam retidos no posto fiscal Nif Caraú desde sete de junho de dois mil e vinte e seis, e que a liberação estaria condicionada ao pagamento prévio do tributo. |
+| OFF 4 | `bac5b66f.wav` | 8.15 | Segundo o recurso, a retenção seria uma forma indireta de coagir o contribuinte a cumprir a obrigação tributária. |
+| OFF 5 | `4c8dec3a.wav` | 19.15 | O julgamento destacou que a jurisprudência consolidada do Supremo Tribunal Federal proíbe o uso de mecanismos indiretos de coerção para obrigar o contribuinte a pagar tributos. Esse entendimento consta de súmulas e de orientação firmada em sede de repercussão geral. |
+| OFF 6 | `72c19b5b.wav` | 17.31 | Segundo a decisão, a administração tributária dispõe de instrumentos próprios para constituir e cobrar o crédito tributário. Não é legítimo substituir os mecanismos ordinários de cobrança pela apreensão ou retenção de bens do contribuinte. |
