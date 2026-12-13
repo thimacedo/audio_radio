@@ -569,3 +569,17 @@ O histórico confirma os perfis, textos de entrada e 91.21 segundos de locução
 ### Atribuição do B1 de 08/12
 
 Samuel apresenta e Lívia lê a reportagem sobre a decisão de Santa Cruz. Não há áudio na pasta diária nem master de 08/12 na pasta de entrega. O valor de R$ 3.158 corresponde à compra e à restituição integral. O roteiro não informa o valor da indenização por danos morais. Conferir o artigo 18 e o prazo de 30 dias.
+
+### B1 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 87.85 segundos de locução bruta. A transcrição recuperou o artigo 18, os 30 dias e as três opções do consumidor. No OFF 2 registrou “março de 2.24” e “3.150 e 8 reais”. Conferir por escuta março de 2024 e R$ 3.158. O reconhecimento fragmentado dos números não confirma erro de locução. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `641fda4b.wav` | 8.63 | Fabricante de ar-condicionado deve devolver o valor pago por aparelho defeituoso e indenizar cliente por danos morais. |
+| OFF 1 | `fbf53ab7.wav` | 10.99 | A segunda Vara da Comarca de Santa Cruz determinou que uma fabricante de aparelhos de ar-condicionado devolva a um cliente o valor integral pago por um produto com defeito. |
+| OFF 2 | `b69cba04.wav` | 12.27 | Segundo os autos, o consumidor comprou o aparelho em março de dois mil e vinte e quatro por três mil cento e cinquenta e oito reais. O equipamento passou a apresentar problemas de funcionamento. |
+| OFF 3 | `1176cd38.wav` | 12.75 | O cliente relatou que procurou a fabricante e a assistência técnica autorizada, mas o problema não foi resolvido no prazo legal. A empresa não apresentou provas para contestar o relato do consumidor. |
+| OFF 4 | `139eb1cd.wav` | 14.11 | A juíza aplicou o artigo dezoito do Código de Defesa do Consumidor. A norma estabelece que os fornecedores respondem solidariamente pelos vícios de qualidade que tornam os produtos impróprios ou inadequados ao consumo. |
+| OFF 5 | `86767f06.wav` | 11.71 | Se o problema não for resolvido no prazo de trinta dias, o consumidor pode exigir a substituição do produto, a devolução imediata da quantia paga ou o abatimento proporcional do preço. |
+| OFF 6 | `999caa58.wav` | 17.39 | Quanto aos danos morais, a sentença considerou que o caso foi além de um atendimento malsucedido. Para a Justiça, o conjunto de dificuldades enfrentadas pelo cliente para solucionar o defeito de um produto novo ultrapassou o mero aborrecimento e justificou a indenização. |
