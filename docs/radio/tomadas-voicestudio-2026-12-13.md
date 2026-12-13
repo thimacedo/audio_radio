@@ -380,3 +380,15 @@ Samuel apresenta e Lívia lê a reportagem sobre a quinta edição do Circuito. 
 ### Atribuição do B4 de 04/12
 
 Lívia apresenta e Leonardo lê a reportagem sobre o encerramento. O roteiro fala em 700 corredores e distingue medalhas para concluintes de troféus para os primeiros de cada categoria. A chamada enfatiza a premiação descrita no corpo da nota, que não reproduz depoimentos sobre a organização.
+
+### B3 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 65.03 segundos de locução bruta. Foram reconhecidos 700 inscritos e 5 de dezembro. Conferir Saraiva Sobrinho e a sigla TJRN. A alternativa de Lívia para o OFF 1, `ef231926.wav` (10,35 s), retoma o nome completo da instituição já lido na abertura sem repetir a sigla. Texto alternativo — Neste ano, o circuito chegou à quinta edição. A iniciativa incentiva a saúde, a qualidade de vida e a integração entre magistrados, servidores e o público externo. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `dd79f7e3.wav` | 9.83 | Corrida do Tribunal de Justiça do Rio Grande do Norte chega à quinta edição e incentiva a integração e a saúde de magistrados e servidores. |
+| OFF 1 | `cef60c6d.wav` | 12.27 | O Circuito Tê Jota Erre Ene chegou à quinta edição em dois mil e vinte e seis. A iniciativa incentiva a saúde, a qualidade de vida e a integração entre magistrados, servidores e o público externo. |
+| OFF 2 | `b5edf89e.wav` | 15.99 | Com setecentos inscritos, a corrida aconteceu na manhã de sábado, cinco de dezembro. A adesão do público reforçou a proposta de promover atividades físicas fora do ambiente de trabalho. O encontro esportivo também foi um momento de confraternização. |
+| OFF 3 | `77ba8037.wav` | 18.71 | O ouvidor-geral do Tribunal de Justiça, desembargador Saraiva Sobrinho, acompanha o evento desde a primeira edição. Para ele, a continuidade da iniciativa demonstra a importância de estimular a prática de exercícios físicos e fortalecer os laços entre os integrantes do Judiciário potiguar. |
+| OFF 4 | `24168107.wav` | 8.23 | O magistrado destacou que, além dos benefícios para a saúde física, a corrida proporciona momentos de convivência e integração. |
