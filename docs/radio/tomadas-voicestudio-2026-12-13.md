@@ -44,3 +44,17 @@ A síntese do encerramento usa dezembro. Na revisão automática, o reconhecimen
 A pasta de origem contém apenas um MP3 identificado como B1 a B7. O B10 não consta entre os masters de dezembro. Para a versão de trabalho, Lívia apresenta e Leonardo lê o OFF. A escolha distribui a reportagem após os OFFs de Lívia no B8 e Samuel no B9. O campo de locutor está vazio.
 
 Na cabeça, identificar a vaga da classe jurista, conforme o corpo da notícia. Distinguir a votação de 2 de dezembro da escolha anterior de 7 de outubro. Manter as três advogadas e os votos divergentes na revisão. Se houver original aproveitável no acervo local, dar preferência a ele.
+
+### Ordem de montagem do B10
+
+São 90.45 segundos brutos. Os textos de entrada e os perfis foram conferidos no histórico. O reconhecimento automático divergiu em “lista tríplice” e nos nomes das candidatas e dos desembargadores. Conferir o áudio antes de aprovar ou regravar. Nenhuma entrega deste boletim foi confirmada.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `ab9cf364.wav` | 8.79 | Tribunal de Justiça do Rio Grande do Norte define nomes para a lista tríplice da classe jurista do Tribunal Regional Eleitoral potiguar. |
+| OFF 1 | `641aa0ac.wav` | 14.59 | O Pleno do Tribunal de Justiça do Rio Grande do Norte realizou, na sessão administrativa desta quarta-feira, dois de dezembro, a votação para complementar a lista tríplice, exclusivamente feminina. |
+| OFF 2 | `26aba8c6.wav` | 14.63 | As indicadas concorrem à vaga de membro titular da classe jurista do Tribunal Regional Eleitoral do Rio Grande do Norte. A vaga foi aberta com o término do biênio do advogado Daniel Cabral Mariz Maia. |
+| OFF 3 | `c0672451.wav` | 12.75 | A votação avaliou os nomes das dez advogadas que tiveram a inscrição deferida. O presidente votou na advogada Karen Vasconcelos dos Santos Lima para a segunda vaga da lista. |
+| OFF 4 | `f9e84892.wav` | 11.27 | A indicação recebeu o apoio da maioria dos desembargadores presentes. Os votos contrários foram dos desembargadores Claudio Santos e Dilermando Mota. |
+| OFF 5 | `b386bcfe.wav` | 11.59 | Para o terceiro nome da lista, o presidente indicou a advogada Fernanda Fernandes dos Santos. O único voto contrário foi do desembargador Henrique Baltazar. |
+| OFF 6 | `00260d29.wav` | 16.83 | A advogada Rúbia Lopes, primeiro nome da lista, foi escolhida por unanimidade na sessão ordinária de sete de outubro. Assim, compõem a lista tríplice Rúbia Lopes, Karen Vasconcelos dos Santos Lima e Fernanda Fernandes dos Santos. |
