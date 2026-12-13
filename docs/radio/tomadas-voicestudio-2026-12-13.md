@@ -464,3 +464,18 @@ O histórico confirma os perfis, textos de entrada e 96.48 segundos de locução
 ### Atribuição do B8 de 04/12
 
 Leonardo apresenta e Samuel lê a reportagem. O total de R$ 200 mil abrange danos morais e materiais. O roteiro apresenta versões distintas sobre o socorro e a união estável. Atribuir cada versão à parte correspondente, sem apresentar a alegação de omissão de socorro como conclusão judicial.
+
+### B8 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 103.72 segundos de locução bruta. A transcrição recuperou o valor total, a RN-177, dezembro de 2023 e o dia 20. Conferir Encanto e Pau dos Ferros, a descrição das lesões e as versões sobre o socorro. A alternativa de Samuel `0e2430fe.wav` (14,15 s) substitui somente o OFF 4 e explicita a autoria da alegação. Comparar por escuta. Texto alternativo — A autora disse que vivia em união estável com a vítima. Para ela, o motorista foi imprudente ao transportar a porta sem segurança. Segundo a autora, o motorista não prestou socorro no local do acidente. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `2c091cf2.wav` | 6.19 | Motorista é condenado a indenizar família de vítima fatal de acidente de trânsito. |
+| OFF 1 | `700cd16f.wav` | 13.91 | A primeira Vara da Comarca de Pau dos Ferros condenou um motorista a pagar duzentos mil reais por danos morais e materiais à família de um homem que morreu em decorrência de um acidente de trânsito. |
+| OFF 2 | `328b52fa.wav` | 12.99 | Segundo os autos, em dezembro de dois mil e vinte e três, a vítima voltava do trabalho para casa. O homem seguia de Encanto para Pau dos Ferros pela rodovia erre ene cento e setenta e sete. |
+| OFF 3 | `43d76af9.wav` | 19.79 | Durante o trajeto, ele foi atingido por uma porta de madeira que se soltou do bagageiro no teto de um carro. A vítima sofreu traumatismo cranioencefálico grave, com edema cerebral difuso e fratura com afundamento frontal por corpo estranho. O homem morreu no dia vinte de dezembro. |
+| OFF 4 | `97186464.wav` | 13.79 | A autora da ação afirmou que vivia em união estável com a vítima. Ela acusou o motorista de imprudência por transportar a porta sem a devida segurança e alegou que ele não prestou socorro no local. |
+| OFF 5 | `6a6a4e42.wav` | 11.51 | Na defesa, o motorista contestou a união estável. Segundo ele, as provas apresentadas mostravam apenas um namoro e não comprovavam o vínculo alegado pela autora. |
+| OFF 6 | `d77241d1.wav` | 13.75 | O réu sustentou que o desprendimento da porta foi imprevisível e inevitável e que não teve relação com a conduta dele. Afirmou ainda que acionou os serviços de emergência para socorrer a vítima. |
+| OFF 7 | `30cda054.wav` | 11.79 | O motorista também negou a existência de danos morais indenizáveis e pediu a extinção do processo sem resolução do mérito ou a rejeição de todos os pedidos da autora. |
