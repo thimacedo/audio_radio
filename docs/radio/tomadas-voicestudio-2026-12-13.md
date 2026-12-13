@@ -598,3 +598,7 @@ O histórico confirma os perfis, textos de entrada e 36.48 segundos de locução
 | OFF 1 | `953899df.wav` | 12.79 | A Vara Única da Comarca de Monte Alegre publicou e homologou a classificação final dos candidatos aprovados na seleção para estágio remunerado de pós-graduação em Direito. |
 | OFF 2 | `ae8f8ab5.wav` | 6.47 | O edital foi divulgado na edição de quatro de dezembro do Diário de Justiça eletrônico. |
 | OFF 3 | `d7152286.wav` | 10.43 | A seleção tem validade de um ano, a contar da data de homologação. A convocação dependerá da ordem de classificação e da ordem administrativa. |
+
+### Atribuição do B3 de 08/12
+
+Leonardo apresenta e Samuel lê o boletim sobre o Prêmio Maria Socorro Pinto de Oliveira. O deferimento das inscrições não equivale a aprovação ou classificação das propostas. A publicação ocorreu em 4 de dezembro e o prazo para contestação terminou no dia 10. Preservar a referência histórica e conferir a grafia de comitevf@tjrn.jus.br em tomada separada.
