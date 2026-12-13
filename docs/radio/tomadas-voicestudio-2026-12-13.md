@@ -237,3 +237,7 @@ O histórico confirma os perfis, textos de entrada e 85.53 segundos de locução
 | OFF 4 | `bad24d05.wav` | 15.23 | A viagem começou no bairro de Candelária e tinha como destino o Barro Vermelho, na zona leste de Natal. Apesar da parada por falta de combustível, o passageiro foi cobrado pelo valor integral da corrida, conforme o extrato anexado aos autos. |
 | OFF 5 | `3ddc6b4b.wav` | 12.15 | Ainda naquela madrugada, o cliente entrou em contato com a plataforma para relatar o ocorrido e fazer uma reclamação formal. Ele pediu o reembolso do valor pago e a reparação pelo transtorno. |
 | OFF 6 | `01d6aa63.wav` | 9.39 | Em resposta, a empresa se limitou a informar que iria alertar o motorista, sem providenciar qualquer restituição financeira ou solução concreta. |
+
+### Atribuição do B8 de 03/12
+
+Lívia apresenta e Leonardo lê a reportagem sobre Lagoa Nova. Distinguir a indenização pelo barulho da negativa do pedido pelas rachaduras. O perito constatou danos e necessidade de reparos, mas afastou a relação causal com o parque eólico. Preservar a diferença entre o tempo de moradia da família, a idade de construção e a idade aparente do imóvel.
