@@ -241,3 +241,17 @@ O histórico confirma os perfis, textos de entrada e 85.53 segundos de locução
 ### Atribuição do B8 de 03/12
 
 Lívia apresenta e Leonardo lê a reportagem sobre Lagoa Nova. Distinguir a indenização pelo barulho da negativa do pedido pelas rachaduras. O perito constatou danos e necessidade de reparos, mas afastou a relação causal com o parque eólico. Preservar a diferença entre o tempo de moradia da família, a idade de construção e a idade aparente do imóvel.
+
+### B8 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 97.37 segundos de locução bruta. A transcrição recuperou a negativa por falta de provas, a distância de aproximadamente 200 metros, os números 40 e 50 e a exclusão da relação entre os danos e o parque. Conferir por escuta “energia eólica”, “idade aparente”, “reparos imediatos” e “deterioração natural”, pois o reconhecimento divergiu nesses pontos. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `7804a411.wav` | 7.59 | Empresa de energia eólica terá que indenizar morador por barulho de aerogeradores no interior do Rio Grande do Norte. |
+| OFF 1 | `04606c7c.wav` | 16.19 | Uma empresa de geração de energia renovável terá que indenizar um morador da zona rural de Lagoa Nova. O ruído contínuo dos aerogeradores instalados perto da casa dele prejudica o sossego e a qualidade de vida do morador. |
+| OFF 2 | `6076ad9d.wav` | 11.99 | Já o pedido de indenização pelas fissuras e rachaduras que surgiram na residência após o início do funcionamento dos equipamentos foi negado por falta de provas. |
+| OFF 3 | `fa893953.wav` | 16.55 | Segundo os autos, o autor da ação é dono de um sítio em Lagoa Nova, onde vive com a família há mais de quarenta anos. Várias torres eólicas foram construídas nos terrenos vizinhos. Uma delas fica a cerca de duzentos metros da casa. |
+| OFF 4 | `cbc596d7.wav` | 13.15 | O morador relatou que os danos na estrutura da casa apareceram depois que a empresa começou a atuar nos terrenos próximos. Ele citou trincas, fissuras e rachões em vários cômodos. |
+| OFF 5 | `7cf21933.wav` | 11.15 | A perícia constatou que a casa foi construída há cerca de quarenta anos, tem idade aparente estimada em cinquenta anos e não possui projeto estrutural. |
+| OFF 6 | `b75a2620.wav` | 20.75 | O perito identificou trincas e rachaduras em áreas internas e externas da residência e apontou a necessidade de reparos imediatos. Mas descartou a relação entre os danos e o parque eólico. Ele atribuiu os problemas estruturais à deterioração natural da construção e à ação do tempo. |
