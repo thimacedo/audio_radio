@@ -687,3 +687,7 @@ O histórico confirma os perfis, textos de entrada e 76.45 segundos de locução
 | OFF 4 | `0d10a685.wav` | 6.59 | O servidor Francisco Chibério da Silva Júnior recebeu a Medalha em Direitos Humanos Marcos Dionísio. |
 | OFF 5 | `41e1e057.wav` | 18.35 | Considerada a mais alta honraria do Parlamento potiguar, a Medalha do Mérito contempla oito categorias. Reconhece serviços prestados à sociedade nas áreas legislativa, cultural, social, educacional e esportiva, além dos direitos humanos, da segurança pública e do trabalho voluntário. |
 | OFF 6 | `d34d61f5.wav` | 17.91 | Ao conduzir a solenidade, o presidente da Assembleia Legislativa, deputado Ezequiel Ferreira, destacou que a homenagem celebra as conquistas de uma vida inteira. O reconhecimento valoriza essas trajetórias e inspira novas gerações a trabalhar pelo futuro do Rio Grande do Norte. |
+
+### Atribuição do B8 de 08/12
+
+Lívia apresenta e Leonardo lê a reportagem. Distinguir a denúncia por peculato da condenação em primeira instância por peculato culposo e da absolvição pela Câmara Criminal. O recebimento do valor em outubro de 2011 aparece como alegação. Conferir a pronúncia de Assú.
