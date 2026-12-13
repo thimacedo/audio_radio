@@ -96,3 +96,18 @@ O histórico confirma os perfis, textos de entrada e 105.89 segundos de locuçã
 | OFF 6 | `8f93c957.wav` | 18.99 | Inicialmente, a juíza determinou, por meio de liminar, o fornecimento do atendimento domiciliar. Como a ordem não foi cumprida, houve o bloqueio judicial de cento e três mil, cento e noventa e um reais e setenta e dois centavos, correspondente a três meses de tratamento. |
 
 Como alternativa ao OFF 6 do B12, foram gerados `92bfa19f.wav` (liminar, 5,95 s) e `d14a07ad.wav` (valor, 9,59 s), ambos com Samuel. A transcrição voltou a divergir no valor. Comparar as duas versões por escuta. Não somar as versões nem liberar o boletim sem confirmar os R$ 103.191,72.
+
+### B13 de 02/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 116.31 segundos de locução bruta. A transcrição divergiu na identificação da 10ª Vara Cível e no valor do OFF 3. A alternativa de Leonardo `027680bc.wav` (9,15 s) diz no texto de entrada “Por danos materiais, a indenização foi fixada em cento e quinze mil, duzentos e sessenta e oito reais e vinte e dois centavos.” O reconhecimento recuperou os algarismos de R$ 115.268,22 nessa alternativa, mas divergiu em outras palavras. Comparar por escuta com `4a46333d.wav` e usar uma única leitura. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `4b5470ae.wav` | 6.23 | Empresa será indenizada em cento e quinze mil reais após desabamento de prédio vizinho em Natal. |
+| OFF 1 | `990d3d91.wav` | 16.38 | A décima Vara Cível da Comarca de Natal condenou a proprietária de um prédio a indenizar uma empresa pelos danos causados pelo desabamento parcial da construção, que atingiu um imóvel vizinho utilizado como almoxarifado. |
+| OFF 2 | `624f56ec.wav` | 11.07 | Na sentença, a Justiça reconheceu a responsabilidade da proprietária pela falta de conservação do prédio, que provocou a queda de parte da estrutura. |
+| OFF 3 | `4a46333d.wav` | 8.27 | A ré deverá pagar cento e quinze mil duzentos e sessenta e oito reais e vinte e dois centavos por danos materiais. |
+| OFF 4 | `d04bd7a8.wav` | 19.51 | Segundo o processo, em março de dois mil e vinte e cinco, parte da construção vizinha desabou sobre o almoxarifado da empresa, no bairro da Ribeira, em Natal. A queda atingiu a cobertura e a laje, provocou a interdição da área e deixou os materiais armazenados expostos. |
+| OFF 5 | `1b8bc3df.wav` | 20.27 | A empresa alegou que o episódio comprometeu suas atividades, gerou prejuízos operacionais e afetou sua imagem e credibilidade perante clientes e fornecedores. A proprietária do imóvel vizinho, embora citada, não apresentou contestação no prazo estabelecido pela Justiça. |
+| OFF 6 | `3642ee9b.wav` | 15.35 | Documentos da Defesa Civil e do Instituto do Patrimônio Histórico e Artístico Nacional, anexados ao processo, apontaram que o desabamento foi provocado pelas más condições de conservação do imóvel vizinho. |
+| OFF 7 | `223e596a.wav` | 19.23 | As vistorias identificaram fissuras, rachaduras, vegetação incrustada e perda de revestimento na construção de onde partiram os escombros. Também foram constatados danos à cobertura e à laje do imóvel atingido, que passou a necessitar de reparos estruturais. |
