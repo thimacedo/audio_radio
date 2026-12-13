@@ -184,3 +184,7 @@ O histórico confirma os perfis, textos de entrada e 77.41 segundos de locução
 | OFF 4 | `4e67fec4.wav` | 8.51 | Diante da gravidade do quadro e da ineficácia dos tratamentos conservadores, houve indicação médica para a realização de cirurgia. |
 | OFF 5 | `14d4ec4a.wav` | 10.23 | Para o procedimento, o médico assistente solicitou materiais específicos, entre eles lâminas debridadoras e microdebridadoras nasais e brocas diamantadas. |
 | OFF 6 | `38121e81.wav` | 12.95 | A empresa alegou que os materiais eram dispensáveis e poderiam ser substituídos por instrumentos cirúrgicos convencionais. Uma junta médica também se manifestou pela negativa de cobertura dos itens. |
+
+### Atribuição do B5 de 03/12
+
+Lívia apresenta e Leonardo lê a reportagem de abertura na Esmarn. Preservar os dias 3 e 4 de dezembro, a abertura às oito horas e a relação de 29 secretarias unificadas entre 54. Corrigir a grafia de “secretárias” para “secretarias” ao se referir às unidades. O B13 da mesma pasta trata do segundo dia e da Carta de Natal, em 04/12. Não fundir os boletins nem antecipar o conteúdo do segundo dia.
