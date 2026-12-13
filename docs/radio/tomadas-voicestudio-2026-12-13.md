@@ -223,3 +223,17 @@ O histórico confirma os perfis, textos de entrada e 88.01 segundos de locução
 ### Atribuição do B7 de 03/12
 
 Samuel apresenta e Lívia lê a reportagem. A decisão prevê a devolução da corrida de R$ 32,50 e o pagamento de R$ 3 mil por danos morais, com correção pela Selic. Distinguir a ausência de reembolso na resposta inicial da empresa da restituição determinada pela Justiça. Manter a origem em Candelária e o destino no Barro Vermelho.
+
+### B7 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 85.53 segundos de locução bruta. O reconhecimento automático recuperou a data de 28 de junho, o horário de 2h59, os dois bairros, R$ 32,50 pela viagem e R$ 3 mil por danos morais. Registrou “Celí” para Selic no OFF 2 e divergiu na expressão “extrato anexado aos autos” no OFF 4. Conferir esses trechos por escuta. A resposta inicial da empresa aparece no OFF 6. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `279d63a2.wav` | 8.39 | Passageiro que precisou empurrar carro de aplicativo após o veículo ficar sem combustível em Natal será indenizado. |
+| OFF 1 | `0ed6bbf8.wav` | 15.83 | Uma plataforma de transporte de passageiros foi condenada a indenizar um cliente após o carro em que ele estava ficar sem combustível no meio do trajeto. O homem desceu do carro e ajudou o motorista a empurrar o veículo até um posto de abastecimento. |
+| OFF 2 | `63b72be1.wav` | 10.59 | A plataforma terá que devolver ao passageiro o valor pago pela corrida. Também terá que pagar três mil reais por danos morais, com correção monetária pela taxa Selic. |
+| OFF 3 | `25d62829.wav` | 13.95 | Segundo os autos, na madrugada de vinte e oito de junho deste ano, por volta das duas horas e cinquenta e nove minutos, o passageiro solicitou uma corrida na categoria premium, por trinta e dois reais e cinquenta centavos. |
+| OFF 4 | `bad24d05.wav` | 15.23 | A viagem começou no bairro de Candelária e tinha como destino o Barro Vermelho, na zona leste de Natal. Apesar da parada por falta de combustível, o passageiro foi cobrado pelo valor integral da corrida, conforme o extrato anexado aos autos. |
+| OFF 5 | `3ddc6b4b.wav` | 12.15 | Ainda naquela madrugada, o cliente entrou em contato com a plataforma para relatar o ocorrido e fazer uma reclamação formal. Ele pediu o reembolso do valor pago e a reparação pelo transtorno. |
+| OFF 6 | `01d6aa63.wav` | 9.39 | Em resposta, a empresa se limitou a informar que iria alertar o motorista, sem providenciar qualquer restituição financeira ou solução concreta. |
