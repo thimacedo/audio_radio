@@ -68,3 +68,15 @@ A única gravação na pasta diária está identificada como B1 a B7. Para os tr
 | B11 · TJ Acadêmico | Samuel | Lívia | O roteiro termina em “realizadas pelos”. Encerrar em “discussões jurídicas e administrativas”, sem acrescentar participantes. |
 | B12 · Atendimento domiciliar | Leonardo | Samuel | Distinguir o bloqueio de R$ 103.191,72 para três meses da decisão sobre cobertura. |
 | B13 · Desabamento em Natal | Lívia | Leonardo | A primeira linha diz B12. O nome no Drive e a planilha concordam em B13. Usar o assunto e a chave B13 para evitar sobrescrever a notícia de saúde. |
+
+### B11 de 02/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 47.07 segundos de locução bruta. O reconhecimento automático divergiu em TJ Acadêmico e nas siglas das universidades. Conferir a pronúncia de UFRN, UERN e Uninassau e o total de 33 estudantes. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `4fa18d37.wav` | 5.75 | Tê Jota Acadêmico recebe estudantes de Direito da U F R N, da Uérne e da Uninassau. |
+| OFF 1 | `86266cdf.wav` | 8.79 | O Tribunal de Justiça do Rio Grande do Norte recebeu nesta quarta-feira, dois de dezembro, a visita de trinta e três estudantes de Direito. |
+| OFF 2 | `c50ef8e2.wav` | 7.95 | Os alunos são da Universidade Federal do Rio Grande do Norte, da Universidade Estadual do Rio Grande do Norte e da Uninassau. |
+| OFF 3 | `71b002c9.wav` | 13.39 | Os universitários participaram de uma edição do Tê Jota Acadêmico. A iniciativa da Secretaria de Comunicação Social do Tribunal aproxima a comunidade acadêmica da atuação institucional do Poder Judiciário. |
+| OFF 4 | `239f9a1f.wav` | 11.19 | Os estudantes puderam conhecer, na prática, o funcionamento da Justiça. Eles assistiram à sessão do Tribunal Pleno e acompanharam as discussões jurídicas e administrativas. |
