@@ -131,3 +131,7 @@ O histórico confirma os perfis, textos de entrada e 87.13 segundos de locução
 | OFF 4 | `5d08fd9e.wav` | 15.83 | A comerciante afirmou que a suspensão impediu o funcionamento do estabelecimento e provocou a perda de alimentos e insumos perecíveis que dependiam de refrigeração. Na ação, pediu indenização por danos materiais, danos morais e lucros cessantes. |
 | OFF 5 | `c1360918.wav` | 11.87 | Em sua defesa, a Cosern alegou a necessidade de adequação do padrão de entrada de energia, a inexistência de falha na medição e a ausência de prejuízos que justificassem as indenizações. |
 | OFF 6 | `df37acb5.wav` | 9.67 | A sentença destacou que o fornecimento de energia elétrica é um serviço público essencial e deve ser prestado de forma contínua, eficiente e adequada. |
+
+### Atribuição do B2 de 03/12
+
+Lívia apresenta e Leonardo lê a decisão da Terceira Câmara Cível. A pasta diária continua sem gravação e a pasta de entrega não contém o B2. O roteiro distingue o prazo de cinco dias para o banco cumprir a ordem da multa diária de R$ 300, limitada inicialmente a 30 dias. Preservar o termo “inicialmente” na edição.
