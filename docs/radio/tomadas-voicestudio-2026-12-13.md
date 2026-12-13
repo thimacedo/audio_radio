@@ -117,3 +117,17 @@ O histórico confirma os perfis, textos de entrada e 116.31 segundos de locuçã
 A pasta diária contém 13 roteiros e nenhuma gravação. Na consulta à pasta de masters, não havia MP3 de 03/12. A busca por outras grafias da data também não retornou áudio correspondente. Conferir o acervo local quando disponível antes da montagem.
 
 Para o B1 sobre a Cosern, Samuel apresenta e Lívia lê a reportagem. A data interna de redação é 02/12. A pasta e a linha 73 da aba DEZ2026 indicam 03/12 como data de produção. A locução não anuncia uma data. Manter os sete mil reais como valor total da condenação e distinguir os pedidos da comerciante da decisão.
+
+### B1 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 87.13 segundos de locução bruta. A transcrição recuperou sete mil reais, mas variou ao identificar a Cosern. Conferir a pronúncia da concessionária na abertura, no primeiro OFF e na defesa. Verificar também a identificação do Juizado Especial Cível e Criminal de São Gonçalo do Amarante. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `3d519806.wav` | 7.15 | Cosern é condenada a indenizar comerciante após cortar energia no mesmo dia do pagamento de acordo. |
+| OFF 1 | `38ca6f0c.wav` | 14.95 | A Cosern foi condenada a pagar sete mil reais em indenizações a uma comerciante. A empresa interrompeu o fornecimento de energia elétrica no mesmo dia em que a consumidora fez um acordo para parcelar a dívida e pagou a primeira parcela. |
+| OFF 2 | `3ac76205.wav` | 13.35 | A sentença é do Juizado Especial Cível e Criminal da Comarca de São Gonçalo do Amarante. De acordo com o processo, a consumidora é titular da conta de energia de um estabelecimento comercial de lanches e pizzas. |
+| OFF 3 | `5e2903ec.wav` | 14.31 | Após receber cobranças que considerou superiores ao seu consumo habitual, ela negociou os débitos com a concessionária e pagou a entrada presencialmente. Mesmo assim, teve o fornecimento de energia elétrica interrompido. |
+| OFF 4 | `5d08fd9e.wav` | 15.83 | A comerciante afirmou que a suspensão impediu o funcionamento do estabelecimento e provocou a perda de alimentos e insumos perecíveis que dependiam de refrigeração. Na ação, pediu indenização por danos materiais, danos morais e lucros cessantes. |
+| OFF 5 | `c1360918.wav` | 11.87 | Em sua defesa, a Cosern alegou a necessidade de adequação do padrão de entrada de energia, a inexistência de falha na medição e a ausência de prejuízos que justificassem as indenizações. |
+| OFF 6 | `df37acb5.wav` | 9.67 | A sentença destacou que o fornecimento de energia elétrica é um serviço público essencial e deve ser prestado de forma contínua, eficiente e adequada. |
