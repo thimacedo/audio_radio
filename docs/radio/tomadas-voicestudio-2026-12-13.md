@@ -341,3 +341,17 @@ O histórico confirma os perfis, textos de entrada e 69.67 segundos de locução
 ### Atribuição do B1 de 04/12
 
 Lívia apresenta e Leonardo lê a reportagem sobre o Tribunal do Júri. O aumento de 47 para 71 é de 51,1% com uma casa decimal. Foram julgados 71 dos 78 processos, cerca de 91%. Os quatro resultados listados somam 82% do total pautado e as sessões não realizadas representam outros 9%. Os sete processos não julgados já estão nesses 9%. A discriminação é parcial. Não atribuir os nove pontos restantes a uma categoria sem fonte. Gravar os resultados em bloco separado.
+
+### B1 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 86.36 segundos de locução bruta. A transcrição do OFF 1 indicou 2006 em lugar de 2026. Leonardo gravou `2c132054.wav` para o OFF 1 e a dupla `15db0f3f.wav` e `1460a643.wav` para o OFF 2. O reconhecimento das alternativas recuperou 24 julgamentos a mais, 51,1%, 71 de 78 e 91%. Conferir por escuta o início da primeira alternativa, a comparação anual, o nome do juiz e a discriminação parcial dos resultados. Usar “deste ano” apenas no contexto de dezembro de 2026. Textos alternativos — Em novembro deste ano, o Tribunal de Justiça do Rio Grande do Norte realizou setenta e uma sessões do júri. Em novembro do ano passado, foram quarenta e sete. O número de julgamentos aumentou em vinte e quatro. A alta foi de cinquenta e um vírgula um por cento. A pauta incluía setenta e oito processos. A Justiça julgou setenta e um deles. Isso corresponde a noventa e um por cento do total. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `c2822d59.wav` | 7.23 | Tribunal do Júri registra aumento de cinquenta e um por cento nos julgamentos de novembro no Rio Grande do Norte. |
+| OFF 1 | `0372cd56.wav` | 13.51 | Em novembro de dois mil e vinte e seis, o Tribunal de Justiça do Rio Grande do Norte realizou setenta e uma sessões do Tribunal do Júri, contra quarenta e sete no mesmo mês do ano anterior. |
+| OFF 2 | `adc9cd52.wav` | 14.35 | Foram vinte e quatro julgamentos a mais, um aumento de cinquenta e um vírgula um por cento. Dos setenta e oito processos pautados, setenta e um foram julgados, o equivalente a noventa e um por cento. |
+| OFF 3 | `fe497bff.wav` | 16.27 | Segundo o juiz da Corregedoria e coordenador do Grupo de Trabalho dos Júris, Felipe Barros, o resultado reflete o esforço conjunto de magistrados, servidores, Ministério Público, advocacia, Defensoria Pública e jurados. |
+| OFF 4 | `b6c447be.wav` | 12.91 | O magistrado destacou a contribuição do grupo para ampliar a capacidade de julgamento. A equipe realizou vinte e sete sessões, cerca de trinta e oito por cento dos júris do mês. |
+| OFF 5 | `175c3b17.wav` | 17.06 | Entre os resultados divulgados, quarenta e sete por cento do total de processos pautados terminaram em condenação e vinte e sete por cento em absolvição. Houve desclassificação em cinco por cento e resultado misto em três por cento. |
+| OFF 6 | `30480d02.wav` | 5.03 | Do total de sessões previstas, nove por cento não foram realizadas. |
