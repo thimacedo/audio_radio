@@ -651,3 +651,7 @@ O histórico confirma os perfis, textos de entrada e 98.57 segundos de locução
 | OFF 4 | `8dca227c.wav` | 10.63 | De acordo com a apuração, o grupo usava fotografias e dados oficiais de integrantes do Ministério Público para criar perfis falsos no WhatsApp. |
 | OFF 5 | `dd493ebb.wav` | 16.19 | Os investigados se passavam por promotores de Justiça do Maranhão, do Piauí e do Acre. Segundo a investigação, eles abordavam pessoas em situação de vulnerabilidade com intimidações ou promessas de benefícios sociais. |
 | OFF 6 | `6a43a1c2.wav` | 18.79 | Em uma das fraudes investigadas, as vítimas recebiam informações falsas sobre investigações, dívidas de pensão alimentícia ou mandados de prisão. Sob ameaça de prisão imediata, o grupo exigia pagamentos para supostamente suspender as ordens judiciais. |
+
+### Atribuição do B6 de 08/12
+
+Leonardo apresenta e Samuel lê a reportagem. A eleição no Pleno ocorreu em 2 de dezembro e a posse foi anunciada para o dia 18 às 10h, em Natal. Separar as duas Câmaras de Contas em tomadas distintas e preservar a diferença entre o ingresso como substituto em 2016 e a posse como conselheiro em junho de 2024.
