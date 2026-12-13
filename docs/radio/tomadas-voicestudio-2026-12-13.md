@@ -619,3 +619,17 @@ O histórico confirma os perfis, textos de entrada e 63.86 segundos de locução
 ### Atribuição do B4 de 08/12
 
 Samuel apresenta e Lívia lê a programação do Seminário de Ética e Integridade. A edição histórica de 08/12 anuncia o evento de 10/12, das 10h às 12h. Preservar os nomes dos dois palestrantes e seus horários em tomadas distintas. O evento é da Justiça do Trabalho. A segunda palestra trata da Justiça Federal.
+
+### B4 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 75.21 segundos de locução bruta. O reconhecimento recuperou a data de 10 de dezembro, o período das 10h ao meio-dia e os horários de cada palestra. Conferir por escuta Giovanni Pacelli Carvalho Lustosa da Costa no OFF 3 e Francisco Glauber Pessoa Alves no OFF 4, além dos títulos das palestras e do seminário. As divergências na transcrição não confirmam erro na fala. Manter o anúncio associado à edição histórica de 08/12. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `336ff7b3.wav` | 9.03 | Tribunal Regional do Trabalho do Rio Grande do Norte promove seminário sobre ética, integridade pública e prevenção à fraude. |
+| OFF 1 | `69ae1264.wav` | 13.03 | O Tribunal Regional do Trabalho do Rio Grande do Norte, por meio da Escola Judicial, promove no dia dez de dezembro o Seminário de Ética e Integridade, em celebração ao Dia Internacional contra a Corrupção. |
+| OFF 2 | `9da92cea.wav` | 9.87 | O evento será presencial, das dez horas ao meio-dia, no auditório da Escola Judicial da vigésima primeira região, com a participação de dois palestrantes. |
+| OFF 3 | `347e6d80.wav` | 10.87 | Às dez horas, Giovanni Pacelli Carvalho Lustosa da Costa vai apresentar a palestra Aspectos comportamentais da integridade pública, do triângulo ao hexágono da fraude. |
+| OFF 4 | `bceaaae3.wav` | 10.91 | Às onze horas, Francisco Glauber Pessoa Alves vai abordar o tema Do diagnóstico à norma, a construção do Código de Ética e Conduta da Justiça Federal no Rio Grande do Norte. |
+| OFF 5 | `4aa0cd8e.wav` | 12.79 | O seminário é destinado a magistrados, servidores, estagiários e trabalhadores terceirizados do tribunal. O objetivo é promover a integração e o aprimoramento institucional da Justiça do Trabalho. |
+| OFF 6 | `61fbe5ea.wav` | 8.71 | A programação aborda questões relacionadas à ética, à integridade, à independência e à qualidade de vida no exercício da magistratura. |
