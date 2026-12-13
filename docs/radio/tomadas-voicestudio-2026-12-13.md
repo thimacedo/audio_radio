@@ -615,3 +615,7 @@ O histórico confirma os perfis, textos de entrada e 63.86 segundos de locução
 | OFF 3 | `6b9fa584.wav` | 8.63 | O prazo para contestar o resultado vai até o dia dez de dezembro. Os candidatos devem encaminhar a solicitação por e-mail. |
 | OFF 4 | `fc5b5632.wav` | 5.35 | O endereço é comitê vê efe, arroba tê jota erre ene, ponto jus, ponto bê erre. |
 | OFF 5 | `0ba37e0d.wav` | 10.87 | O deferimento da inscrição não significa que a proposta de intervenção foi aprovada ou classificada. As propostas ainda serão avaliadas pela comissão. |
+
+### Atribuição do B4 de 08/12
+
+Samuel apresenta e Lívia lê a programação do Seminário de Ética e Integridade. A edição histórica de 08/12 anuncia o evento de 10/12, das 10h às 12h. Preservar os nomes dos dois palestrantes e seus horários em tomadas distintas. O evento é da Justiça do Trabalho. A segunda palestra trata da Justiça Federal.
