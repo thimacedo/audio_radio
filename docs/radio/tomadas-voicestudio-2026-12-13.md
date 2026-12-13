@@ -312,3 +312,16 @@ Leonardo apresenta e Samuel lê a reportagem. O B12 acompanha a homenagem na ret
 ### Atribuição do B13 de 03/12
 
 Samuel apresenta e Lívia lê o relato do segundo dia de encontro na Esmarn em 04/12. O B5 cobre a abertura. Manter a data da pasta como chave de produção e distinguir a elaboração da Carta de Natal de sua aprovação, que o roteiro não confirma.
+
+### B12 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 76.53 segundos de locução bruta. A transcrição recuperou 60 homenageados, a retirada até 17h de 04/12 e a corrida às 6h de 05/12, com cerca de 700 participantes. Conferir por escuta bóton, Leonardo Barbosa, ano de 2026 e QR Code. O prazo é histórico. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `e36f5cca.wav` | 8.9 | Servidores que participaram de todas as edições do Circuito Tê Jota Erre Ene são homenageados durante a entrega de kits. |
+| OFF 1 | `fcf001b7.wav` | 10.15 | Para marcar os cinco anos do circuito, sessenta pessoas receberam um bóton comemorativo por terem participado de todas as edições da corrida. |
+| OFF 2 | `4dee1ca6.wav` | 10.63 | A entrega dos bótons acontece nesta sexta-feira, quatro de dezembro, durante a retirada dos kits na sede do Tribunal de Justiça do Rio Grande do Norte. |
+| OFF 3 | `b1a5da6a.wav` | 14.03 | A corrida acontece neste sábado, cinco de dezembro, às seis horas da manhã. A programação vai reunir cerca de setecentos participantes e incentivar a prática esportiva, a saúde e a qualidade de vida. |
+| OFF 4 | `5d53ccca.wav` | 14.43 | Participante assíduo do circuito, o colaborador Leonardo Barbosa foi um dos homenageados. Ele destacou o novo percurso da edição de dois mil e vinte e seis e elogiou a evolução do evento ao longo dos anos. |
+| OFF 5 | `07d4abaa.wav` | 18.39 | Os participantes têm até as dezessete horas desta sexta-feira, quatro de dezembro, para retirar os kits na sede do tribunal. Para receber o material, é preciso apresentar um documento oficial com foto ou o código quê erre do comprovante de inscrição na corrida. |
