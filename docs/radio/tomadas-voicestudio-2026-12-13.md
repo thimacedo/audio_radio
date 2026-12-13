@@ -166,3 +166,7 @@ O histórico confirma os perfis, textos de entrada e 90.28 segundos de locução
 | OFF 4 | `bac5b66f.wav` | 8.15 | Segundo o recurso, a retenção seria uma forma indireta de coagir o contribuinte a cumprir a obrigação tributária. |
 | OFF 5 | `4c8dec3a.wav` | 19.15 | O julgamento destacou que a jurisprudência consolidada do Supremo Tribunal Federal proíbe o uso de mecanismos indiretos de coerção para obrigar o contribuinte a pagar tributos. Esse entendimento consta de súmulas e de orientação firmada em sede de repercussão geral. |
 | OFF 6 | `72c19b5b.wav` | 17.31 | Segundo a decisão, a administração tributária dispõe de instrumentos próprios para constituir e cobrar o crédito tributário. Não é legítimo substituir os mecanismos ordinários de cobrança pela apreensão ou retenção de bens do contribuinte. |
+
+### Atribuição do B4 de 03/12
+
+Samuel apresenta e Lívia lê a reportagem. O texto diferencia R$ 7.900 de reembolso dos materiais e R$ 3 mil por danos morais. Corrigir “na rosto” para “no rosto”. Atribuir à operadora a alegação de que os materiais poderiam ser substituídos. Preservar a manifestação da junta médica.
