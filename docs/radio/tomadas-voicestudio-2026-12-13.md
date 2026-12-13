@@ -669,3 +669,7 @@ O histórico confirma os perfis, textos de entrada e 96.21 segundos de locução
 | OFF 4 | `47c48d83.wav` | 14.07 | A eleição também definiu a composição das duas Câmaras de Contas. O conselheiro Renato Dias vai presidir a primeira Câmara, que terá como integrantes os conselheiros Gilberto Jales e George Soares. |
 | OFF 5 | `186dd1c9.wav` | 10.71 | A segunda Câmara será presidida pelo conselheiro Paulo Roberto Alves. Também vão integrar o colegiado os conselheiros Carlos Thompson e Poti Júnior. |
 | OFF 6 | `b8c54c58.wav` | 15.83 | Atual vice-presidente da corte, Antonio Ed ingressou no tribunal em dois mil e dezesseis como conselheiro substituto, após aprovação em concurso público. Em junho de dois mil e vinte e quatro, assumiu o cargo de conselheiro. |
+
+### Atribuição do B7 de 08/12
+
+Samuel apresenta e Lívia lê a reportagem. A lista identifica duas magistradas e um servidor. Completar a data truncada “8/” como 8 de dezembro, terça-feira, com base na pasta e na data do roteiro. Separar cada homenageado e a respectiva medalha para revisão.
