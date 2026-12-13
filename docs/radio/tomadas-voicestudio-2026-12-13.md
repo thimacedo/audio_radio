@@ -372,3 +372,7 @@ O histórico confirma os perfis, textos de entrada e 84.58 segundos de locução
 | OFF 3 | `f71c6676.wav` | 12.55 | Conduzida pelo Departamento de Pesquisas Judiciárias do Conselho Nacional de Justiça, a pesquisa dá continuidade aos estudos sobre a composição da magistratura brasileira. |
 | OFF 4 | `8487857f.wav` | 18.07 | Os resultados vão orientar o planejamento estratégico do Poder Judiciário e a formulação de políticas judiciárias voltadas à igualdade de gênero, à equidade racial, à acessibilidade, ao aperfeiçoamento da gestão e à saúde de magistradas e magistrados. |
 | OFF 5 | `0c29d4f2.wav` | 16.07 | O questionário inclui perguntas sobre formação acadêmica, tempo de carreira, formas de ingresso na magistratura, alcance das políticas de ações afirmativas, experiências profissionais anteriores e progressão na carreira. |
+
+### Atribuição do B3 de 04/12
+
+Samuel apresenta e Lívia lê a reportagem sobre a quinta edição do Circuito. O roteiro de 04/12 situa a prova em 05/12 e informa 700 inscritos. Manter a atribuição ao desembargador Saraiva Sobrinho. As tomadas anteriores sobre kits pertencem ao B12 de 03/12.
