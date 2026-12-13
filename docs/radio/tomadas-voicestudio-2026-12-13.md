@@ -460,3 +460,7 @@ O histórico confirma os perfis, textos de entrada e 96.48 segundos de locução
 | OFF 5 | `e494d282.wav` | 9.55 | Testemunhas reforçaram os relatos da vítima. O próprio réu confirmou o relacionamento e admitiu os fatos descritos na denúncia. |
 | OFF 6 | `a12276b8.wav` | 11.99 | O Código Penal considera crime perseguir alguém de forma reiterada, por qualquer meio, quando a conduta invade ou perturba a liberdade ou a privacidade da pessoa. |
 | OFF 7 | `08a3300f.wav` | 14.51 | Inicialmente, a pena foi fixada em seis meses de reclusão e dez dias-multa. Com o aumento de metade previsto para o caso, a pena final foi de nove meses de reclusão e quinze dias-multa, em regime aberto. |
+
+### Atribuição do B8 de 04/12
+
+Leonardo apresenta e Samuel lê a reportagem. O total de R$ 200 mil abrange danos morais e materiais. O roteiro apresenta versões distintas sobre o socorro e a união estável. Atribuir cada versão à parte correspondente, sem apresentar a alegação de omissão de socorro como conclusão judicial.
