@@ -392,3 +392,15 @@ O histórico confirma os perfis, textos de entrada e 65.03 segundos de locução
 | OFF 2 | `b5edf89e.wav` | 15.99 | Com setecentos inscritos, a corrida aconteceu na manhã de sábado, cinco de dezembro. A adesão do público reforçou a proposta de promover atividades físicas fora do ambiente de trabalho. O encontro esportivo também foi um momento de confraternização. |
 | OFF 3 | `77ba8037.wav` | 18.71 | O ouvidor-geral do Tribunal de Justiça, desembargador Saraiva Sobrinho, acompanha o evento desde a primeira edição. Para ele, a continuidade da iniciativa demonstra a importância de estimular a prática de exercícios físicos e fortalecer os laços entre os integrantes do Judiciário potiguar. |
 | OFF 4 | `24168107.wav` | 8.23 | O magistrado destacou que, além dos benefícios para a saúde física, a corrida proporciona momentos de convivência e integração. |
+
+### B4 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 65.50 segundos de locução bruta. A transcrição recuperou os 700 corredores, as medalhas dos concluintes e os troféus dos primeiros colocados. A alternativa de Lívia para a abertura, `bcb96280.wav` (7,79 s), usa o nome do tribunal por extenso. Conferir a identificação da instituição e as modalidades por escuta. Texto alternativo — Corredores comemoram resultados na premiação da quinta edição do circuito do Tribunal de Justiça do Rio Grande do Norte. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `9abe6626.wav` | 6.11 | Participantes celebram conquistas na premiação da quinta edição do Circuito Tê Jota Erre Ene. |
+| OFF 1 | `445c22e8.wav` | 16.02 | A confraternização e a festa no pódio marcaram o encerramento da quinta edição do circuito do Tribunal de Justiça do Rio Grande do Norte. A prova reuniu setecentos corredores, entre servidores e pessoas da comunidade. |
+| OFF 2 | `b7483726.wav` | 16.19 | Assim como no ano passado, o pódio foi instalado no pátio interno da sede do Poder Judiciário. Todos os participantes que concluíram a prova receberam medalhas. Os primeiros colocados de cada categoria ganharam troféus. |
+| OFF 3 | `4781767c.wav` | 15.35 | A competição teve categorias para servidores e magistrados do tribunal, ativos ou aposentados, familiares e a comunidade em geral. Para as pessoas com deficiência, houve as modalidades cadeirante e andante. |
+| OFF 4 | `0d4bba8c.wav` | 11.83 | A programação teve como objetivo incentivar a prática de atividades físicas e promover a integração entre magistrados, servidores, familiares e a comunidade. |
