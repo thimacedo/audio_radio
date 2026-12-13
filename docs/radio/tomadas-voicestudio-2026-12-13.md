@@ -205,3 +205,17 @@ O histórico confirma os perfis, textos de entrada e 78.42 segundos de locução
 ### Atribuição do B6 de 03/12
 
 Leonardo apresenta e Samuel lê a reportagem. O laudo estimou os reparos em R$ 10.808,08. O roteiro não identifica esse valor como quantia fixada na condenação. Manter a distinção e atribuir ao banco a contestação da inspeção sensorial. Grafar contravergas em uma palavra.
+
+### B6 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 88.01 segundos de locução bruta. O reconhecimento automático recuperou a rejeição do argumento do banco, mas divergiu do valor do orçamento no OFF 5 e na alternativa `3b720c39.wav` (Samuel, 8,91 s). A segunda transcrição registrou R$ 10.888,08. Confirmar por escuta a estimativa de R$ 10.808,08 e usar apenas uma versão correta. Conferir também a expressão “vergas e contravergas”. Texto da alternativa — Segundo a planilha da perita, a estimativa para reparar todos os danos foi de dez mil, oitocentos e oito reais e oito centavos. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `0a88dc56.wav` | 6.35 | Banco é condenado por vícios construtivos em imóvel financiado por programa social. |
+| OFF 1 | `683ab23d.wav` | 14.31 | Uma instituição financeira foi condenada depois que o imóvel adquirido pela autora da ação apresentou vícios construtivos. A compra foi feita por meio de um programa social financiado pelo banco réu. |
+| OFF 2 | `137298d8.wav` | 16.75 | Segundo a sentença, as falhas incluem rachaduras, infiltrações, mofo, fissuras na parede das janelas e ausência de vergas e contravergas em portas e janelas. Os problemas foram identificados depois que a autora começou a morar no local. |
+| OFF 3 | `df1cff5a.wav` | 16.47 | Consta nos autos que os vícios decorrem do descumprimento das especificações mínimas previstas em portarias do Ministério das Cidades e de violações de normas técnicas de engenharia. Uma perícia confirmou os problemas no imóvel. |
+| OFF 4 | `25dd91b6.wav` | 12.59 | O juiz destacou que uma profissional habilitada em engenharia civil elaborou o laudo após vistoriar o local e analisar a documentação, seguindo as normas técnicas aplicáveis. |
+| OFF 5 | `f322d8b2.wav` | 11.03 | A perita também elaborou uma planilha orçamentária. Ela estimou o custo da reparação integral dos danos em dez mil oitocentos e oito reais e oito centavos. |
+| OFF 6 | `faca979c.wav` | 10.51 | Na contestação, o banco argumentou que o laudo apresenta inconsistências técnicas por se tratar de inspeção sensorial. O argumento não foi aceito. |
