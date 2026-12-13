@@ -280,3 +280,13 @@ Samuel apresenta e Lívia lê a reportagem. A plataforma voltou a qualificar a c
 ### Atribuição do B11 de 03/12
 
 Lívia apresenta e Leonardo lê o comunicado da Segunda Câmara Cível. A sessão de 8 de dezembro foi cancelada. Os processos passaram para 15 de dezembro às oito horas. Manter as datas completas no arquivo histórico.
+
+### B11 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 32.33 segundos de locução bruta. A transcrição recuperou o cancelamento de 8 de dezembro e a transferência para 15 de dezembro às oito horas. Conferir por escuta a pronúncia de Berenice Capuxú, Câmara Cível, sessão híbrida e a ordem das palavras no último OFF. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `b589861c.wav` | 7.47 | Segunda Câmara Cível do Tribunal de Justiça do Rio Grande do Norte cancela sessão ordinária do dia oito de dezembro. |
+| OFF 1 | `bf8b197a.wav` | 16.07 | A presidente da Segunda Câmara Cível do Tribunal de Justiça do Rio Grande do Norte, desembargadora Berenice Capuxú, informa que não será realizada a sessão ordinária híbrida marcada para terça-feira, oito de dezembro. |
+| OFF 2 | `cba9c92e.wav` | 8.79 | Os processos da pauta serão julgados na sessão ordinária híbrida do dia quinze de dezembro, terça-feira, às oito horas. |
