@@ -501,3 +501,15 @@ O histórico confirma os perfis, textos de entrada e 92.21 segundos de locução
 | OFF 4 | `c568aece.wav` | 13.31 | O colegiado destacou que a discussão sobre a autenticidade das capturas de tela e uma eventual violação da cadeia de custódia exige uma análise aprofundada das provas, incompatível com essa fase do processo. |
 | OFF 5 | `32de9224.wav` | 11.79 | Segundo a decisão, em regra, cabe ao Judiciário verificar a legalidade do processo administrativo disciplinar e o respeito ao devido processo legal, ao contraditório e à ampla defesa. |
 | OFF 6 | `1a633e3e.wav` | 18.31 | O Judiciário não pode substituir a administração na avaliação das provas, salvo em caso de ilegalidade ou arbitrariedade manifesta. A decisão também aponta que o histórico funcional favorável e a natureza alimentar da remuneração não bastam para autorizar a reintegração por liminar. |
+
+### B10 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 57.47 segundos de locução bruta. A transcrição recuperou a transferência de 8 para 7 de dezembro. Conferir a Portaria Conjunta PRES/CRE nº 15/2026 por escuta. A locução usa o número e o ano sem as siglas dos órgãos. A alternativa de Leonardo `a334555c.wav` (13,55 s) para o OFF 1 ainda apresentou reconhecimento fragmentado do ano. Texto alternativo — O Dia da Justiça é celebrado em oito de dezembro. Neste ano, o tribunal transferiu o feriado forense para o dia sete, conforme a portaria conjunta número quinze, de dois mil e vinte e seis. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `c03c54b0.wav` | 9.67 | Tribunal Regional Eleitoral do Rio Grande do Norte não terá expediente regular na segunda-feira, sete de dezembro, devido ao feriado do Dia da Justiça. |
+| OFF 1 | `9f396530.wav` | 13.51 | O feriado forense do Dia da Justiça, celebrado em oito de dezembro, foi transferido para o dia sete. A mudança está prevista na portaria conjunta número quinze de dois mil e vinte e seis. |
+| OFF 2 | `3cb6bdb0.wav` | 9.63 | Com isso, a sede do tribunal e os cartórios eleitorais do estado não estarão abertos para atendimento ao público na segunda-feira. |
+| OFF 3 | `f018bfc7.wav` | 15.59 | Nos feriados forenses, não há expediente regular nos órgãos do Poder Judiciário. Há mudanças no funcionamento de tribunais e fóruns, inclusive na contagem dos prazos processuais, conforme as normas aplicáveis. |
+| OFF 4 | `8d07e6c2.wav` | 9.07 | O feriado forense não implica, necessariamente, a suspensão das atividades do comércio e dos demais setores da sociedade. |
