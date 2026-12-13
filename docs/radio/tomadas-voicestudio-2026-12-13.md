@@ -170,3 +170,17 @@ O histórico confirma os perfis, textos de entrada e 90.28 segundos de locução
 ### Atribuição do B4 de 03/12
 
 Samuel apresenta e Lívia lê a reportagem. O texto diferencia R$ 7.900 de reembolso dos materiais e R$ 3 mil por danos morais. Corrigir “na rosto” para “no rosto”. Atribuir à operadora a alegação de que os materiais poderiam ser substituídos. Preservar a manifestação da junta médica.
+
+### B4 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 77.41 segundos de locução bruta. A transcrição recuperou os dois valores, mas trocou “dispensáveis” por “indispensáveis” no OFF 6. Na alternativa `1f4d696c.wav` (Lívia, 15,75 s), o reconhecimento recuperou a possibilidade de substituir e dispensar os itens. Comparar por escuta e usar apenas uma versão. Conferir também a pronúncia do diagnóstico e dos materiais cirúrgicos. Texto alternativo — Segundo a operadora, os materiais solicitados poderiam ser substituídos por instrumentos cirúrgicos convencionais. Por isso, a empresa alegou que poderia dispensar esses itens. Uma junta médica também se manifestou pela negativa de cobertura. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `25e425e5.wav` | 8.79 | Plano de saúde é condenado a reembolsar paciente por falta de materiais cirúrgicos e a pagar indenização por danos morais. |
+| OFF 1 | `d06799ba.wav` | 10.27 | A terceira Vara do Juizado Especial Cível da Comarca de Natal determinou que uma empresa de plano de saúde reembolse uma paciente em sete mil e novecentos reais. |
+| OFF 2 | `382d26bb.wav` | 10.95 | O reembolso é pela compra de materiais cirúrgicos usados na retirada de um tumor ósseo na face. A sentença também condenou a empresa a pagar três mil reais por danos morais. |
+| OFF 3 | `85f3b0b8.wav` | 15.71 | Segundo os autos, a paciente foi diagnosticada com rinossinusite crônica associada a um osteoma no seio frontal esquerdo, um tumor ósseo benigno localizado no rosto. A condição provocava obstrução respiratória severa e dores de cabeça diárias. |
+| OFF 4 | `4e67fec4.wav` | 8.51 | Diante da gravidade do quadro e da ineficácia dos tratamentos conservadores, houve indicação médica para a realização de cirurgia. |
+| OFF 5 | `14d4ec4a.wav` | 10.23 | Para o procedimento, o médico assistente solicitou materiais específicos, entre eles lâminas debridadoras e microdebridadoras nasais e brocas diamantadas. |
+| OFF 6 | `38121e81.wav` | 12.95 | A empresa alegou que os materiais eram dispensáveis e poderiam ser substituídos por instrumentos cirúrgicos convencionais. Uma junta médica também se manifestou pela negativa de cobertura dos itens. |
