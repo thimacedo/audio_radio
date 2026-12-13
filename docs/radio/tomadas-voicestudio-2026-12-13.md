@@ -111,3 +111,9 @@ O histórico confirma os perfis, textos de entrada e 116.31 segundos de locuçã
 | OFF 5 | `1b8bc3df.wav` | 20.27 | A empresa alegou que o episódio comprometeu suas atividades, gerou prejuízos operacionais e afetou sua imagem e credibilidade perante clientes e fornecedores. A proprietária do imóvel vizinho, embora citada, não apresentou contestação no prazo estabelecido pela Justiça. |
 | OFF 6 | `3642ee9b.wav` | 15.35 | Documentos da Defesa Civil e do Instituto do Patrimônio Histórico e Artístico Nacional, anexados ao processo, apontaram que o desabamento foi provocado pelas más condições de conservação do imóvel vizinho. |
 | OFF 7 | `223e596a.wav` | 19.23 | As vistorias identificaram fissuras, rachaduras, vegetação incrustada e perda de revestimento na construção de onde partiram os escombros. Também foram constatados danos à cobertura e à laje do imóvel atingido, que passou a necessitar de reparos estruturais. |
+
+## Boletins de 03/12
+
+A pasta diária contém 13 roteiros e nenhuma gravação. Na consulta à pasta de masters, não havia MP3 de 03/12. A busca por outras grafias da data também não retornou áudio correspondente. Conferir o acervo local quando disponível antes da montagem.
+
+Para o B1 sobre a Cosern, Samuel apresenta e Lívia lê a reportagem. A data interna de redação é 02/12. A pasta e a linha 73 da aba DEZ2026 indicam 03/12 como data de produção. A locução não anuncia uma data. Manter os sete mil reais como valor total da condenação e distinguir os pedidos da comerciante da decisão.
