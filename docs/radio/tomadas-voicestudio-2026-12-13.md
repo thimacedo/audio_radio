@@ -551,3 +551,17 @@ O histórico confirma os perfis, textos de entrada e 89.42 segundos de locução
 | OFF 3 | `4880547f.wav` | 17.79 | Os participantes tiveram aulas de reforço em língua portuguesa e matemática, além de atividades sobre cidadania e inclusão digital. A proposta foi fortalecer a formação dos jovens e ampliar as oportunidades de preparação para o trabalho por meio da aprendizagem profissional. |
 | OFF 4 | `ab1cfd06.wav` | 13.15 | O encerramento teve entrega de certificados, lanche coletivo e apresentação musical. A juíza Marcella Alves de Vilar, gestora regional do Programa de Combate ao Trabalho Infantil, representou o tribunal. |
 | OFF 5 | `d3bfaf41.wav` | 12.59 | A magistrada destacou a importância de aproximar a Justiça do Trabalho de ações preventivas e de iniciativas que promovam oportunidades para adolescentes em situação de vulnerabilidade social. |
+
+### B13 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 91.21 segundos de locução bruta. O reconhecimento recuperou 55%, 32%, 87% em 24 horas e a comparação de dois dias com 14 dias em 2020. As contagens e o percentual de concessões ficaram ambíguos. Conferir por escuta 584.063, 663.003, 88,09% e 78.940 antes de liberar. Na conferência conjunta de B1 a B13 de 04/12 foram encontrados 85 IDs principais distintos com perfil, texto de entrada e duração correspondentes ao histórico do VoiceStudio, totalizando 1.104,73 segundos brutos. A contagem exclui alternativas e não indica aprovação. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `9e06f8ad.wav` | 8.15 | Justiça concede mais de quinhentas e oitenta e quatro mil medidas protetivas nos dez primeiros meses de dois mil e vinte e seis. |
+| OFF 1 | `7216809d.wav` | 10.79 | Entre janeiro e outubro deste ano, o Poder Judiciário concedeu quinhentas e oitenta e quatro mil e sessenta e três medidas protetivas de urgência. |
+| OFF 2 | `4e7879ff.wav` | 13.63 | Segundo o Conselho Nacional de Justiça, foram analisados seiscentos e sessenta e três mil e três pedidos. A Justiça concedeu oitenta e oito vírgula zero nove por cento das solicitações. |
+| OFF 3 | `f2d5839d.wav` | 16.23 | Previstas na Lei Maria da Penha, as medidas protegem mulheres em situação de violência doméstica e familiar. Podem incluir o afastamento do agressor do lar e a proibição de se aproximar ou de entrar em contato com a vítima. |
+| OFF 4 | `209f573c.wav` | 18.19 | A rapidez na análise dos pedidos é importante diante dos riscos à integridade física e psicológica das vítimas. No mesmo período, a Justiça negou setenta e oito mil novecentos e quarenta pedidos, o equivalente a onze vírgula nove por cento do total. |
+| OFF 5 | `2d6844bf.wav` | 16.23 | Segundo o conselho, cinquenta e cinco por cento das solicitações foram analisadas no mesmo dia e outros trinta e dois por cento em até um dia. No total, oitenta e sete por cento receberam resposta em até vinte e quatro horas. |
+| OFF 6 | `42cd8fec.wav` | 7.99 | O tempo médio de análise de todos os pedidos foi de dois dias. Em dois mil e vinte, a média era de quatorze dias. |
