@@ -525,3 +525,16 @@ Samuel apresenta e Lívia lê a reportagem sobre o encerramento do curso Aprende
 ### Atribuição do B13 de 04/12
 
 Lívia apresenta e Leonardo lê os dados do CNJ. A soma de 584.063 concessões e 78.940 negativas corresponde aos 663.003 pedidos analisados. Os percentuais de 88,09% e 11,9% têm precisões diferentes. Distinguir a proporção de respostas em 24 horas da média global de dois dias.
+
+### B11 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 80.62 segundos de locução bruta. O reconhecimento recuperou 3 de dezembro e Eduardo Serrano da Rocha, mas divergiu em Manassés Campos. Conferir por escuta o nome do homenageado, a identificação da região, os nomes dos familiares e Cast 21. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `678baf5f.wav` | 9.23 | Presidente do Tribunal Regional do Trabalho inaugura a Sala Manassés Campos e as salas reformadas das turmas de julgamento. |
+| OFF 1 | `b890b5b5.wav` | 17.27 | Na quinta-feira, três de dezembro, o presidente do Tribunal Regional do Trabalho da vigésima primeira região, desembargador Eduardo Serrano da Rocha, inaugurou a Sala Multimídia Manassés Campos e as salas reformadas das turmas de julgamento. |
+| OFF 2 | `588c4345.wav` | 12.15 | Magistrados e servidores acompanharam o descerramento das placas. Segundo o presidente, as obras de infraestrutura têm o objetivo de aprimorar os serviços judiciários. |
+| OFF 3 | `46a62417.wav` | 13.31 | A solenidade homenageou o servidor Manassés Campos, que idealizou o espaço e foi um dos criadores da TV Justiça. Manassés também era cantor e compositor e faleceu em dois mil e vinte e três. |
+| OFF 4 | `fc183208.wav` | 16.71 | A viúva, Ana Lúcia Fernandes Campos, e o filho, Eduardo Luís Fernandes Campos, participaram da cerimônia. Ana Lúcia, que conviveu com Manassés por vinte e seis anos, agradeceu a homenagem e doou discos do artista à biblioteca do tribunal. |
+| OFF 5 | `598e5baf.wav` | 11.95 | O antigo estúdio da Coordenadoria de Comunicação Social foi recuperado. O espaço vai receber gravações do Cast vinte e um, entrevistas, reuniões e exibições de filmes. |
