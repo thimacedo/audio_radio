@@ -408,3 +408,17 @@ O histórico confirma os perfis, textos de entrada e 65.50 segundos de locução
 ### Atribuição do B5 de 04/12
 
 Leonardo apresenta e Samuel lê a reportagem. Distinguir R$ 2 mil de danos morais e R$ 219,80 de restituição. Atribuir à autora os relatos sobre o atendimento e as justificativas dos funcionários. Se o corpo do Google Docs vier vazio, conferir o conteúdo de cada aba e os elementos de texto dos parágrafos antes de classificar o roteiro como ausente.
+
+### B5 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 92.69 segundos de locução bruta. A transcrição recuperou os dois mil reais e os componentes da restituição. Conferir o valor integral, o nome do juizado, São José de Mipibu e a data de junho de 2025. No OFF 3 o reconhecimento apontou 2020 e na alternativa `1a62738b.wav` de Samuel (14,11 s) registrou julho. Não escolher versão sem escuta. A referência relativa vale apenas para a edição de 2026. Texto alternativo — A consumidora contou que, em junho do ano passado, ela e o marido falaram com o estabelecimento por aplicativo de mensagens. A atendente foi receptiva e explicou a programação e os detalhes do pacote. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `f33ebb01.wav` | 7.63 | Espaço de eventos e lazer vai indenizar casal por falha no serviço durante jantar de Dia dos Namorados. |
+| OFF 1 | `c7531292.wav` | 13.67 | O nono Juizado Especial Cível da Comarca de Natal condenou um espaço de lazer e eventos localizado em São José de Mipibu por falha na prestação do serviço durante um jantar de Dia dos Namorados. |
+| OFF 2 | `47320ebe.wav` | 13.23 | A Justiça determinou o pagamento de dois mil reais por danos morais. O estabelecimento também terá de devolver ao casal os duzentos e dezenove reais e oitenta centavos pagos pelo pacote. |
+| OFF 3 | `c3146ad4.wav` | 16.67 | Segundo o relato da consumidora, em junho de dois mil e vinte e cinco, ela e o marido entraram em contato com o estabelecimento por aplicativo de mensagens. A atendente recebeu bem o casal e informou a programação e os detalhes do serviço. |
+| OFF 4 | `5b6db180.wav` | 12.07 | A consumidora escolheu um pacote mais caro que as outras opções oferecidas pelo estabelecimento. O serviço incluía música ao vivo, entrada, prato principal e sobremesa. |
+| OFF 5 | `e903830a.wav` | 14.07 | A autora da ação alegou que nenhuma das promessas foi cumprida. Segundo ela, os itens do cardápio anunciado não foram servidos, não havia bebidas disponíveis e o casal ficou sem atendimento efetivo. |
+| OFF 6 | `063f6138.wav` | 15.35 | Ainda segundo a consumidora, os próprios funcionários apontaram a ausência da cozinheira e a falta de insumos como causas do problema. A gerente precisou ajudar na cozinha para tentar suprir a falta da profissional. |
