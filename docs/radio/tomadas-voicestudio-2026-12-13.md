@@ -276,3 +276,7 @@ O histórico confirma os perfis, textos de entrada e 78.14 segundos de locução
 ### Atribuição do B10 de 03/12
 
 Samuel apresenta e Lívia lê a reportagem. A plataforma voltou a qualificar a conta antes da sentença. Não atribuir ao juízo uma ordem de reativação nem tratar a alegação de conteúdo não original como fato comprovado. A condenação mencionada é de R$ 3 mil por danos morais.
+
+### Atribuição do B11 de 03/12
+
+Lívia apresenta e Leonardo lê o comunicado da Segunda Câmara Cível. A sessão de 8 de dezembro foi cancelada. Os processos passaram para 15 de dezembro às oito horas. Manter as datas completas no arquivo histórico.
