@@ -80,3 +80,17 @@ O histórico confirma os perfis, textos de entrada e 47.07 segundos de locução
 | OFF 2 | `c50ef8e2.wav` | 7.95 | Os alunos são da Universidade Federal do Rio Grande do Norte, da Universidade Estadual do Rio Grande do Norte e da Uninassau. |
 | OFF 3 | `71b002c9.wav` | 13.39 | Os universitários participaram de uma edição do Tê Jota Acadêmico. A iniciativa da Secretaria de Comunicação Social do Tribunal aproxima a comunidade acadêmica da atuação institucional do Poder Judiciário. |
 | OFF 4 | `239f9a1f.wav` | 11.19 | Os estudantes puderam conhecer, na prática, o funcionamento da Justiça. Eles assistiram à sessão do Tribunal Pleno e acompanharam as discussões jurídicas e administrativas. |
+
+### B12 de 02/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 105.89 segundos de locução bruta. A transcrição identificou os dez mil reais de indenização, mas registrou 133.931 no último OFF. O roteiro e o texto enviado dizem R$ 103.191,72. Conferir o valor por escuta antes de liberar o áudio. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `f88cc0c5.wav` | 7.11 | Justiça determina que plano de saúde custeie atendimento domiciliar para idosa com Alzheimer. |
+| OFF 1 | `6af24c9b.wav` | 9.51 | A décima sétima Vara Cível da Comarca de Natal condenou uma operadora de plano de saúde ao pagamento de dez mil reais por danos morais. |
+| OFF 2 | `b8ca15d4.wav` | 17.39 | A empresa negou o custeio de tratamento domiciliar para uma paciente de oitenta e oito anos, em estágio terminal da doença de Alzheimer. A sentença determinou que a operadora custeie integralmente o atendimento em regime de vinte e quatro horas. |
+| OFF 3 | `e92bf65e.wav` | 21.03 | Segundo os autos do processo, a paciente está acamada e depende integralmente de terceiros para realizar atividades básicas. O quadro clínico inclui disfagia orofaríngea grave, com risco de broncoaspiração, além de incontinência, contraturas articulares e histórico de pneumonia aspirativa. |
+| OFF 4 | `c867df07.wav` | 16.39 | Diante da gravidade do quadro, o laudo médico recomendou internação domiciliar em regime integral, com equipe multiprofissional, medicamentos, equipamentos, insumos e suplementação nutricional. A operadora negou o tratamento. |
+| OFF 5 | `e8e6d9c5.wav` | 15.47 | Em sua defesa, a empresa alegou que o atendimento domiciliar não está expressamente previsto no rol de procedimentos e eventos em saúde da Agência Nacional de Saúde Suplementar, e que o contrato exclui essa cobertura. |
+| OFF 6 | `8f93c957.wav` | 18.99 | Inicialmente, a juíza determinou, por meio de liminar, o fornecimento do atendimento domiciliar. Como a ordem não foi cumprida, houve o bloqueio judicial de cento e três mil, cento e noventa e um reais e setenta e dois centavos, correspondente a três meses de tratamento. |
