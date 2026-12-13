@@ -426,3 +426,18 @@ O histórico confirma os perfis, textos de entrada e 92.69 segundos de locução
 ### Atribuição do B6 de 04/12
 
 Samuel apresenta e Lívia lê a reportagem. O valor de R$ 2.315.558,49 é a proposta inicial, igual ao orçamento estimado. A empresa foi convocada em 22 de setembro e tinha até as nove horas do dia seguinte para apresentar documentos. Distinguir os pedidos da empresa da conclusão da sentença, que não reconheceu ilegalidade comprovada.
+
+### B6 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 99.44 segundos de locução bruta. A transcrição recuperou dez concorrentes, a última posição, 22 de setembro e o prazo das nove horas do dia seguinte. A leitura do preço no OFF 3 divergiu no reconhecimento. A alternativa de Lívia `c0a3a6d0.wav` (7,47 s) recuperou os componentes numéricos com grafia irregular. Verificar por escuta os R$ 2.315.558,49, a negativa do pedido e as alegações sobre a convocação. Escolher somente uma leitura do preço. Texto alternativo — A empresa propôs dois milhões trezentos e quinze mil quinhentos e cinquenta e oito reais e quarenta e nove centavos. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `25ae10ea.wav` | 6.23 | Justiça nega pedido de empresa para reabrir prazo em licitação da Prefeitura de Natal. |
+| OFF 1 | `93bcfdde.wav` | 17.47 | A segunda Vara da Fazenda Pública da Comarca de Natal negou o pedido de uma empresa que tentava reverter sua inabilitação em uma licitação da prefeitura para contratar serviços de pavimentação. A sentença concluiu que não houve comprovação de ilegalidade no procedimento. |
+| OFF 2 | `3c77f360.wav` | 13.79 | Segundo os autos, dez empresas participaram da concorrência eletrônica pelo Portal de Compras do Município. A autora não apresentou lances e manteve a proposta inicial, igual ao orçamento estimado pela prefeitura. |
+| OFF 3 | `4baef156.wav` | 8.07 | O valor da proposta foi de dois milhões, trezentos e quinze mil, quinhentos e cinquenta e oito reais e quarenta e nove centavos. |
+| OFF 4 | `d94cc379.wav` | 12.87 | A empresa ficou em décimo e último lugar. Após a inabilitação das concorrentes anteriores, recebeu a convocação em vinte e dois de setembro para entregar os documentos até as nove horas do dia seguinte. |
+| OFF 5 | `3d771209.wav` | 12.47 | Como não cumpriu o prazo, a empresa foi inabilitada e o item foi declarado fracassado. A autora contestou a convocação. Alegou que não recebeu aviso prévio por e-mail e que o prazo foi insuficiente. |
+| OFF 6 | `f8329d7b.wav` | 14.39 | A empresa também afirmou que o pedido de prorrogação não foi analisado e que não teve oportunidade de recorrer. Por isso, entrou com um mandado de segurança para anular a convocação, a inabilitação e a homologação do resultado. |
+| OFF 7 | `55f31f5f.wav` | 14.15 | A autora pediu a reabertura do prazo para enviar os documentos, com aviso prévio por chat e e-mail. Pediu ainda que o município fosse impedido de realizar nova licitação ou contratar o serviço até o julgamento final da ação. |
