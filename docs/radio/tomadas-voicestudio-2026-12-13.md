@@ -376,3 +376,7 @@ O histórico confirma os perfis, textos de entrada e 84.58 segundos de locução
 ### Atribuição do B3 de 04/12
 
 Samuel apresenta e Lívia lê a reportagem sobre a quinta edição do Circuito. O roteiro de 04/12 situa a prova em 05/12 e informa 700 inscritos. Manter a atribuição ao desembargador Saraiva Sobrinho. As tomadas anteriores sobre kits pertencem ao B12 de 03/12.
+
+### Atribuição do B4 de 04/12
+
+Lívia apresenta e Leonardo lê a reportagem sobre o encerramento. O roteiro fala em 700 corredores e distingue medalhas para concluintes de troféus para os primeiros de cada categoria. A chamada enfatiza a premiação descrita no corpo da nota, que não reproduz depoimentos sobre a organização.
