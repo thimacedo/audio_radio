@@ -731,3 +731,7 @@ Samuel apresenta e Lívia relata o furto em Ielmo Marinho. A condenação recai 
 ### Atribuição do B11 de 08/12
 
 Lívia apresenta e Leonardo lê a decisão de Currais Novos. A Justiça negou os pedidos contra a loja de departamentos. Não confundir com o B12.
+
+### Atribuição do B12 de 08/12
+
+Leonardo apresenta e Samuel lê o caso de Natal. A rede de supermercados foi condenada. R$ 8.350 é o valor do Pix. O roteiro não especifica o valor da condenação nem quais pedidos foram integralmente acolhidos.
