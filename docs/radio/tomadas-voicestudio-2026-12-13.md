@@ -479,3 +479,7 @@ O histórico confirma os perfis, textos de entrada e 103.72 segundos de locuçã
 | OFF 5 | `6a6a4e42.wav` | 11.51 | Na defesa, o motorista contestou a união estável. Segundo ele, as provas apresentadas mostravam apenas um namoro e não comprovavam o vínculo alegado pela autora. |
 | OFF 6 | `d77241d1.wav` | 13.75 | O réu sustentou que o desprendimento da porta foi imprevisível e inevitável e que não teve relação com a conduta dele. Afirmou ainda que acionou os serviços de emergência para socorrer a vítima. |
 | OFF 7 | `30cda054.wav` | 11.79 | O motorista também negou a existência de danos morais indenizáveis e pediu a extinção do processo sem resolução do mérito ou a rejeição de todos os pedidos da autora. |
+
+### Atribuição do B9 de 04/12
+
+Samuel apresenta e Lívia lê a reportagem. A decisão manteve a negativa de suspensão dos efeitos da demissão. Identificar o envio das mensagens como denúncia, sem identificar a aluna. O tribunal não decidiu sobre a autenticidade das capturas de tela nessa etapa.
