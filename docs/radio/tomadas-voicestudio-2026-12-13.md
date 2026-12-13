@@ -587,3 +587,14 @@ O histórico confirma os perfis, textos de entrada e 87.85 segundos de locução
 ### Atribuição do B2 de 08/12
 
 Lívia apresenta e Leonardo lê a reportagem sobre a seleção da Vara Única de Monte Alegre. A edição de 4 de dezembro do Diário de Justiça eletrônico divulgou o edital. O prazo de um ano começa na homologação. Não fixar data final nem anunciar convocação imediata.
+
+### B2 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 36.48 segundos de locução bruta. A transcrição recuperou 4 de dezembro e um ano. Na alternativa de Leonardo `0f487938.wav` (11,39 s) para o OFF 3, o reconhecimento recuperou as condições da convocação, mas ainda divergiu em “homologação”. Conferir também o nome de Monte Alegre e a palavra “edital”. Comparar as versões por escuta. Texto alternativo — O prazo de validade é de um ano. A contagem começa com a homologação do resultado. A convocação depende da ordem de classificação e da ordem administrativa. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `a4ffe7cc.wav` | 6.79 | Vara Única de Monte Alegre homologa resultado final da seleção para estágio de pós-graduação em Direito. |
+| OFF 1 | `953899df.wav` | 12.79 | A Vara Única da Comarca de Monte Alegre publicou e homologou a classificação final dos candidatos aprovados na seleção para estágio remunerado de pós-graduação em Direito. |
+| OFF 2 | `ae8f8ab5.wav` | 6.47 | O edital foi divulgado na edição de quatro de dezembro do Diário de Justiça eletrônico. |
+| OFF 3 | `d7152286.wav` | 10.43 | A seleção tem validade de um ano, a contar da data de homologação. A convocação dependerá da ordem de classificação e da ordem administrativa. |
