@@ -188,3 +188,16 @@ O histórico confirma os perfis, textos de entrada e 77.41 segundos de locução
 ### Atribuição do B5 de 03/12
 
 Lívia apresenta e Leonardo lê a reportagem de abertura na Esmarn. Preservar os dias 3 e 4 de dezembro, a abertura às oito horas e a relação de 29 secretarias unificadas entre 54. Corrigir a grafia de “secretárias” para “secretarias” ao se referir às unidades. O B13 da mesma pasta trata do segundo dia e da Carta de Natal, em 04/12. Não fundir os boletins nem antecipar o conteúdo do segundo dia.
+
+### B5 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 78.42 segundos de locução bruta. A transcrição recuperou os dias 3 e 4 de dezembro, 29 de 54 secretarias e o início às oito horas. Conferir por escuta Esmarn, a expressão “solenidade de abertura”, o nome do desembargador Ibanez Monteiro e a frase sobre qualificação profissional. O reconhecimento automático divergiu nesses trechos. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `cb5a07f5.wav` | 5.63 | Esmarn recebe o primeiro encontro dos chefes das secretarias judiciárias unificadas. |
+| OFF 1 | `c1cfc19b.wav` | 15.47 | A Escola de Magistratura do Rio Grande do Norte sedia, nesta quinta e sexta-feira, três e quatro de dezembro, o primeiro encontro dos chefes das secretarias judiciárias unificadas do Poder Judiciário potiguar. |
+| OFF 2 | `02c36e2e.wav` | 10.31 | O Tribunal de Justiça do Rio Grande do Norte promove o evento por meio do Núcleo Permanente de Apoio às Secretarias Judiciárias Unificadas. |
+| OFF 3 | `78118372.wav` | 16.99 | A iniciativa busca integrar as unidades judiciárias, incentivar a troca de experiências, valorizar boas práticas e construir, de forma coletiva, propostas para aperfeiçoar as atividades das secretarias judiciárias unificadas. |
+| OFF 4 | `28d4bdce.wav` | 12.67 | Das cinquenta e quatro secretarias existentes no estado, vinte e nove são unificadas. Neste primeiro dia, a programação começou às oito horas, com a solenidade de abertura. |
+| OFF 5 | `8595b703.wav` | 17.35 | O presidente do Tribunal de Justiça do Rio Grande do Norte, desembargador Ibanez Monteiro, participou da abertura. O magistrado destacou que a qualificação profissional é uma necessidade dos servidores e uma obrigação institucional. |
