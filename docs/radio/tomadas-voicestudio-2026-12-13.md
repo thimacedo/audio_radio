@@ -337,3 +337,7 @@ O histórico confirma os perfis, textos de entrada e 69.67 segundos de locução
 | OFF 2 | `3bf38b1d.wav` | 15.83 | A programação termina nesta sexta-feira, quatro de dezembro, na Escola da Magistratura do Rio Grande do Norte. O evento é promovido pelo Núcleo Permanente de Apoio às Secretarias Judiciárias Unificadas do Tribunal de Justiça do Rio Grande do Norte. |
 | OFF 3 | `8a986483.wav` | 10.51 | As atividades começaram com o acolhimento dos participantes e a apresentação da dinâmica de elaboração da Carta de Natal das Secretarias Judiciárias Unificadas. |
 | OFF 4 | `08f5a52e.wav` | 18.67 | Em seguida, os chefes participaram de mesas-redondas simultâneas, organizadas por áreas de atuação. Os temas foram atendimento e gestão administrativa, análise processual, cumprimento e certificação de prazos. Os grupos discutiram experiências e questões ligadas às rotinas de cada setor. |
+
+### Atribuição do B1 de 04/12
+
+Lívia apresenta e Leonardo lê a reportagem sobre o Tribunal do Júri. O aumento de 47 para 71 é de 51,1% com uma casa decimal. Foram julgados 71 dos 78 processos, cerca de 91%. Os quatro resultados listados somam 82% do total pautado e as sessões não realizadas representam outros 9%. Os sete processos não julgados já estão nesses 9%. A discriminação é parcial. Não atribuir os nove pontos restantes a uma categoria sem fonte. Gravar os resultados em bloco separado.
