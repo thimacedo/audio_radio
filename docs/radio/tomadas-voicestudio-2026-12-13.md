@@ -255,3 +255,7 @@ O histórico confirma os perfis, textos de entrada e 97.37 segundos de locução
 | OFF 4 | `cbc596d7.wav` | 13.15 | O morador relatou que os danos na estrutura da casa apareceram depois que a empresa começou a atuar nos terrenos próximos. Ele citou trincas, fissuras e rachões em vários cômodos. |
 | OFF 5 | `7cf21933.wav` | 11.15 | A perícia constatou que a casa foi construída há cerca de quarenta anos, tem idade aparente estimada em cinquenta anos e não possui projeto estrutural. |
 | OFF 6 | `b75a2620.wav` | 20.75 | O perito identificou trincas e rachaduras em áreas internas e externas da residência e apontou a necessidade de reparos imediatos. Mas descartou a relação entre os danos e o parque eólico. Ele atribuiu os problemas estruturais à deterioração natural da construção e à ação do tempo. |
+
+### Atribuição do B9 de 03/12
+
+Leonardo apresenta e Samuel lê a reportagem. A chamada se restringe à decisão de desbloqueio no caso concreto, pois o artigo 833 do Código de Processo Civil admite exceções. Preservar a origem dos valores, R$ 1.409 de salário e R$ 1.818,16 de seguro-desemprego, e a ausência de demonstração de fraude ou abuso.
