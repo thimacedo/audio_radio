@@ -148,3 +148,7 @@ O histórico confirma os perfis, textos de entrada e 90.17 segundos de locução
 | OFF 3 | `6fdb15c8.wav` | 14.27 | Segundo os autos, após o falecimento da antiga curadora do beneficiário, a Justiça nomeou uma nova representante legal. Os dados foram atualizados junto ao Instituto Nacional do Seguro Social. |
 | OFF 4 | `32e4e229.wav` | 20.22 | Entretanto, divergências cadastrais internas da instituição financeira continuaram impedindo o acesso aos recursos. Ao recorrer, o banco questionou o prazo estabelecido e a aplicação da multa, alegando a necessidade de observar procedimentos administrativos internos. |
 | OFF 5 | `c3d5bdb2.wav` | 14.15 | Para o colegiado, entretanto, a natureza alimentar do benefício justifica a urgência da medida, especialmente por se tratar de recursos destinados à manutenção de uma pessoa com deficiência. |
+
+### Atribuição do B3 de 03/12
+
+Leonardo apresenta e Samuel lê a reportagem sobre ICMS. Não há áudio na pasta diária nem master correspondente na pasta de entrega. Atribuir à empresa a alegação de retenção desde 7 de junho de 2026. O roteiro não informa o resultado do recurso nem ordem específica de liberação. Manter a distinção entre a alegação e a fundamentação da decisão.
