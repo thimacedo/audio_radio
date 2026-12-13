@@ -219,3 +219,7 @@ O histórico confirma os perfis, textos de entrada e 88.01 segundos de locução
 | OFF 4 | `25dd91b6.wav` | 12.59 | O juiz destacou que uma profissional habilitada em engenharia civil elaborou o laudo após vistoriar o local e analisar a documentação, seguindo as normas técnicas aplicáveis. |
 | OFF 5 | `f322d8b2.wav` | 11.03 | A perita também elaborou uma planilha orçamentária. Ela estimou o custo da reparação integral dos danos em dez mil oitocentos e oito reais e oito centavos. |
 | OFF 6 | `faca979c.wav` | 10.51 | Na contestação, o banco argumentou que o laudo apresenta inconsistências técnicas por se tratar de inspeção sensorial. O argumento não foi aceito. |
+
+### Atribuição do B7 de 03/12
+
+Samuel apresenta e Lívia lê a reportagem. A decisão prevê a devolução da corrida de R$ 32,50 e o pagamento de R$ 3 mil por danos morais, com correção pela Selic. Distinguir a ausência de reembolso na resposta inicial da empresa da restituição determinada pela Justiça. Manter a origem em Candelária e o destino no Barro Vermelho.
