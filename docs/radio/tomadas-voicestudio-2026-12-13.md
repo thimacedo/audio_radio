@@ -517,3 +517,7 @@ O histórico confirma os perfis, textos de entrada e 57.47 segundos de locução
 ### Atribuição do B11 de 04/12
 
 Leonardo apresenta e Samuel lê a homenagem a Manassés Campos. Usar Tribunal Regional do Trabalho da 21ª Região, conforme a abertura e o corpo, apesar de TRE no título. A solenidade ocorreu em 3 de dezembro.
+
+### Atribuição do B12 de 04/12
+
+Samuel apresenta e Lívia lê a reportagem sobre o encerramento do curso Aprendendo a Aprender em 2 de dezembro. Preservar o público da iniciativa, a parceria e a atribuição à juíza Marcella Alves de Vilar.
