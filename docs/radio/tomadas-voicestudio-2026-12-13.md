@@ -290,3 +290,17 @@ O histórico confirma os perfis, textos de entrada e 32.33 segundos de locução
 | Cabeça | `b589861c.wav` | 7.47 | Segunda Câmara Cível do Tribunal de Justiça do Rio Grande do Norte cancela sessão ordinária do dia oito de dezembro. |
 | OFF 1 | `bf8b197a.wav` | 16.07 | A presidente da Segunda Câmara Cível do Tribunal de Justiça do Rio Grande do Norte, desembargadora Berenice Capuxú, informa que não será realizada a sessão ordinária híbrida marcada para terça-feira, oito de dezembro. |
 | OFF 2 | `cba9c92e.wav` | 8.79 | Os processos da pauta serão julgados na sessão ordinária híbrida do dia quinze de dezembro, terça-feira, às oito horas. |
+
+### B10 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 89.09 segundos de locução bruta. O reconhecimento recuperou os R$ 3 mil e divergiu no ano dos OFFs 2 e 4. As alternativas de Lívia `9d0c8710.wav` (13,07 s) e `1397c919.wav` (12,59 s) recuperaram “11 de junho deste ano” e “4 de agosto do mesmo ano”. Usar referências relativas somente no contexto da edição de dezembro de 2026. Conferir por escuta “conteúdo não original”, o nome da juíza, a perda do objeto do pedido de reativação e a responsabilidade pela prova. Não somar versões. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `a2791305.wav` | 7.47 | Justiça condena rede social a indenizar criadora de conteúdo após exclusão de programa de remuneração. |
+| OFF 1 | `16ce6bbd.wav` | 11.03 | O terceiro Juizado Especial Cível e Criminal da Comarca de Mossoró condenou uma plataforma de rede social a pagar três mil reais por danos morais a uma criadora de conteúdo. |
+| OFF 2 | `794bc6b6.wav` | 14.03 | A criadora participava de um programa da plataforma que remunerava a produção de vídeos. Em onze de junho de dois mil e vinte e seis, ela foi excluída do programa sob a alegação de que teria publicado conteúdo não original. |
+| OFF 3 | `fb3d3be7.wav` | 9.23 | A plataforma não informou quais vídeos teriam motivado a medida, nem apresentou uma análise técnica que comprovasse a suposta irregularidade. |
+| OFF 4 | `49ba6bcb.wav` | 13.35 | A conta voltou a ser qualificada para o programa em quatro de agosto de dois mil e vinte e seis. Como a situação foi regularizada antes da sentença, a Justiça considerou que o pedido de reativação perdeu o objeto. |
+| OFF 5 | `fabf3c88.wav` | 16.15 | Permaneceram em análise os pedidos relacionados aos prejuízos financeiros e aos danos morais. A juíza Welma Maria Ferreira de Menezes aplicou o Código de Processo Civil, segundo o qual cada parte deve apresentar as provas que sustentam suas alegações. |
+| OFF 6 | `60f9089f.wav` | 17.83 | Na prática, cabia à plataforma demonstrar o fato que teria justificado a retirada da criadora do programa de remuneração. A magistrada destacou que a plataforma tem liberdade para estabelecer critérios de participação e excluir usuários que efetivamente descumpram as regras. |
