@@ -325,3 +325,15 @@ O histórico confirma os perfis, textos de entrada e 76.53 segundos de locução
 | OFF 3 | `b1a5da6a.wav` | 14.03 | A corrida acontece neste sábado, cinco de dezembro, às seis horas da manhã. A programação vai reunir cerca de setecentos participantes e incentivar a prática esportiva, a saúde e a qualidade de vida. |
 | OFF 4 | `5d53ccca.wav` | 14.43 | Participante assíduo do circuito, o colaborador Leonardo Barbosa foi um dos homenageados. Ele destacou o novo percurso da edição de dois mil e vinte e seis e elogiou a evolução do evento ao longo dos anos. |
 | OFF 5 | `07d4abaa.wav` | 18.39 | Os participantes têm até as dezessete horas desta sexta-feira, quatro de dezembro, para retirar os kits na sede do tribunal. Para receber o material, é preciso apresentar um documento oficial com foto ou o código quê erre do comprovante de inscrição na corrida. |
+
+### B13 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 69.67 segundos de locução bruta. A transcrição recuperou 04/12 e a elaboração da Carta de Natal. Conferir por escuta o nome do núcleo e as áreas das mesas-redondas. Na conferência conjunta de B1 a B13 de 03/12, 81 IDs principais distintos corresponderam aos textos de entrada, perfis e durações no VoiceStudio. Somam 1.040,08 segundos sem alternativas, trilhas ou vinhetas. Nenhum desses registros equivale a aprovação de master. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `2253edb5.wav` | 9.47 | Chefes de secretarias judiciárias elaboram a Carta de Natal no segundo dia de encontro do Tribunal de Justiça do Rio Grande do Norte. |
+| OFF 1 | `a761b68a.wav` | 15.19 | O segundo dia do primeiro encontro dos chefes das secretarias judiciárias unificadas do Poder Judiciário potiguar foi marcado pela troca de experiências e pela construção coletiva de propostas para aprimorar os serviços judiciários. |
+| OFF 2 | `3bf38b1d.wav` | 15.83 | A programação termina nesta sexta-feira, quatro de dezembro, na Escola da Magistratura do Rio Grande do Norte. O evento é promovido pelo Núcleo Permanente de Apoio às Secretarias Judiciárias Unificadas do Tribunal de Justiça do Rio Grande do Norte. |
+| OFF 3 | `8a986483.wav` | 10.51 | As atividades começaram com o acolhimento dos participantes e a apresentação da dinâmica de elaboração da Carta de Natal das Secretarias Judiciárias Unificadas. |
+| OFF 4 | `08f5a52e.wav` | 18.67 | Em seguida, os chefes participaram de mesas-redondas simultâneas, organizadas por áreas de atuação. Os temas foram atendimento e gestão administrativa, análise processual, cumprimento e certificação de prazos. Os grupos discutiram experiências e questões ligadas às rotinas de cada setor. |
