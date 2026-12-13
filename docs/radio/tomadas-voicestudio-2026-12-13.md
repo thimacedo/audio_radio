@@ -705,3 +705,7 @@ O histórico confirma os perfis, textos de entrada e 107.61 segundos de locuçã
 | OFF 4 | `ee10a4f9.wav` | 15.87 | Na denúncia, o Ministério Público atribuiu ao servidor o crime de peculato. Esse crime ocorre quando um funcionário público se apropria de dinheiro ou bens, ou faz o desvio desses recursos, em razão do cargo que ocupa. |
 | OFF 5 | `c706f9d9.wav` | 20.23 | A terceira Vara da Comarca de Assú afastou a acusação de apropriação intencional e condenou o policial por peculato culposo. Nessa modalidade, a negligência do servidor contribui para o crime praticado por outra pessoa. A pena foi substituída por uma restritiva de direitos. |
 | OFF 6 | `87e1dd74.wav` | 16.67 | Tanto a defesa quanto o Ministério Público recorreram da sentença. Ao analisar os recursos, a Câmara Criminal concluiu que não havia elementos suficientes para sustentar a condenação em nenhuma das duas modalidades do crime. |
+
+### Atribuição do B9 de 08/12
+
+Leonardo apresenta e Samuel lê a reportagem. O recurso foi acolhido apenas quanto ao celular, que deve ser devolvido. Manter a condenação a pouco mais de sete anos, o regime inicialmente fechado e os 729 dias-multa. Atribuir os relatos da abordagem aos depoimentos e a conclusão jurídica ao colegiado.
