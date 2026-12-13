@@ -655,3 +655,17 @@ O histórico confirma os perfis, textos de entrada e 98.57 segundos de locução
 ### Atribuição do B6 de 08/12
 
 Leonardo apresenta e Samuel lê a reportagem. A eleição no Pleno ocorreu em 2 de dezembro e a posse foi anunciada para o dia 18 às 10h, em Natal. Separar as duas Câmaras de Contas em tomadas distintas e preservar a diferença entre o ingresso como substituto em 2016 e a posse como conselheiro em junho de 2024.
+
+### B6 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 96.21 segundos de locução bruta. O reconhecimento recuperou a posse em 18 de dezembro às 10h no OFF 1. Para testar outra leitura, substituir a cabeça por `e85d6301.wav`, manter o OFF 1 e substituir o OFF 2 por `5ce90999.wav` e `8431d44c.wav`, nessa ordem. A transcrição alternativa registrou 2017 e 2018. Confirmar por escuta o biênio 2027 e 2028, os nomes completos e a composição das duas câmaras. Não liberar com datas divergentes. Textos alternativos — Novos dirigentes do Tribunal de Contas do Rio Grande do Norte tomam posse em dezoito de dezembro. O mandato abrange os anos de dois mil e vinte e sete e dois mil e vinte e oito. O novo presidente será o conselheiro Antonio Ed Souza Santana. O conselheiro George Montenegro Soares assume a vice-presidência. A eleição foi unânime na sessão do pleno de dois de dezembro. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `ad4ee691.wav` | 11.23 | Dirigentes do Tribunal de Contas do Estado eleitos para o biênio de dois mil e vinte e sete e dois mil e vinte e oito tomam posse no dia dezoito de dezembro. |
+| OFF 1 | `3fae4a3c.wav` | 14.39 | A solenidade de posse do novo presidente e dos demais dirigentes do Tribunal de Contas do Rio Grande do Norte será realizada no dia dezoito de dezembro, às dez horas da manhã, no plenário da corte, em Natal. |
+| OFF 2 | `f0b063a0.wav` | 15.63 | O conselheiro Antonio Ed Souza Santana assumirá a presidência do tribunal. O vice-presidente será o conselheiro George Montenegro Soares. Os dois foram eleitos por unanimidade em sessão do pleno no dia dois de dezembro. |
+| OFF 3 | `3e9bd819.wav` | 14.35 | O conselheiro Carlos Thompson Costa Fernandes ficará à frente da Corregedoria. Gilberto Jales vai dirigir a Escola de Contas Professor Severino Lopes de Oliveira. Poti Júnior será o ouvidor de Contas. |
+| OFF 4 | `47c48d83.wav` | 14.07 | A eleição também definiu a composição das duas Câmaras de Contas. O conselheiro Renato Dias vai presidir a primeira Câmara, que terá como integrantes os conselheiros Gilberto Jales e George Soares. |
+| OFF 5 | `186dd1c9.wav` | 10.71 | A segunda Câmara será presidida pelo conselheiro Paulo Roberto Alves. Também vão integrar o colegiado os conselheiros Carlos Thompson e Poti Júnior. |
+| OFF 6 | `b8c54c58.wav` | 15.83 | Atual vice-presidente da corte, Antonio Ed ingressou no tribunal em dois mil e dezesseis como conselheiro substituto, após aprovação em concurso público. Em junho de dois mil e vinte e quatro, assumiu o cargo de conselheiro. |
