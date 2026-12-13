@@ -521,3 +521,7 @@ Leonardo apresenta e Samuel lê a homenagem a Manassés Campos. Usar Tribunal Re
 ### Atribuição do B12 de 04/12
 
 Samuel apresenta e Lívia lê a reportagem sobre o encerramento do curso Aprendendo a Aprender em 2 de dezembro. Preservar o público da iniciativa, a parceria e a atribuição à juíza Marcella Alves de Vilar.
+
+### Atribuição do B13 de 04/12
+
+Lívia apresenta e Leonardo lê os dados do CNJ. A soma de 584.063 concessões e 78.940 negativas corresponde aos 663.003 pedidos analisados. Os percentuais de 88,09% e 11,9% têm precisões diferentes. Distinguir a proporção de respostas em 24 horas da média global de dois dias.
