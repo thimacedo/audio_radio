@@ -58,3 +58,13 @@ São 90.45 segundos brutos. Os textos de entrada e os perfis foram conferidos no
 | OFF 4 | `f9e84892.wav` | 11.27 | A indicação recebeu o apoio da maioria dos desembargadores presentes. Os votos contrários foram dos desembargadores Claudio Santos e Dilermando Mota. |
 | OFF 5 | `b386bcfe.wav` | 11.59 | Para o terceiro nome da lista, o presidente indicou a advogada Fernanda Fernandes dos Santos. O único voto contrário foi do desembargador Henrique Baltazar. |
 | OFF 6 | `00260d29.wav` | 16.83 | A advogada Rúbia Lopes, primeiro nome da lista, foi escolhida por unanimidade na sessão ordinária de sete de outubro. Assim, compõem a lista tríplice Rúbia Lopes, Karen Vasconcelos dos Santos Lima e Fernanda Fernandes dos Santos. |
+
+## Boletins finais de 02/12
+
+A única gravação na pasta diária está identificada como B1 a B7. Para os trechos ausentes dos três boletins seguintes, usar estas atribuições de trabalho. Preservar eventual original válido.
+
+| Boletim | Cabeça | OFF | Conferência editorial |
+| --- | --- | --- | --- |
+| B11 · TJ Acadêmico | Samuel | Lívia | O roteiro termina em “realizadas pelos”. Encerrar em “discussões jurídicas e administrativas”, sem acrescentar participantes. |
+| B12 · Atendimento domiciliar | Leonardo | Samuel | Distinguir o bloqueio de R$ 103.191,72 para três meses da decisão sobre cobertura. |
+| B13 · Desabamento em Natal | Lívia | Leonardo | A primeira linha diz B12. O nome no Drive e a planilha concordam em B13. Usar o assunto e a chave B13 para evitar sobrescrever a notícia de saúde. |
