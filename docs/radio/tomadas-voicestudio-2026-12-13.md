@@ -404,3 +404,7 @@ O histórico confirma os perfis, textos de entrada e 65.50 segundos de locução
 | OFF 2 | `b7483726.wav` | 16.19 | Assim como no ano passado, o pódio foi instalado no pátio interno da sede do Poder Judiciário. Todos os participantes que concluíram a prova receberam medalhas. Os primeiros colocados de cada categoria ganharam troféus. |
 | OFF 3 | `4781767c.wav` | 15.35 | A competição teve categorias para servidores e magistrados do tribunal, ativos ou aposentados, familiares e a comunidade em geral. Para as pessoas com deficiência, houve as modalidades cadeirante e andante. |
 | OFF 4 | `0d4bba8c.wav` | 11.83 | A programação teve como objetivo incentivar a prática de atividades físicas e promover a integração entre magistrados, servidores, familiares e a comunidade. |
+
+### Atribuição do B5 de 04/12
+
+Leonardo apresenta e Samuel lê a reportagem. Distinguir R$ 2 mil de danos morais e R$ 219,80 de restituição. Atribuir à autora os relatos sobre o atendimento e as justificativas dos funcionários. Se o corpo do Google Docs vier vazio, conferir o conteúdo de cada aba e os elementos de texto dos parágrafos antes de classificar o roteiro como ausente.
