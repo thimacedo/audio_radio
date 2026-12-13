@@ -38,3 +38,9 @@ O histórico do VoiceStudio registra 127.52 segundos de apresentação antes dos
 | Redes e despedida | `31f2f0a0.wav` | 8.87 |
 
 A síntese do encerramento usa dezembro. Na revisão automática, o reconhecimento divergiu nos créditos, no endereço do site e nas redes. Conferir por escuta se a voz diz Leonardo Almeida, TJRN.jus.br, @TJRNoficial e @TJRNnotícias. Também conferir as cabeças 2 a 4 e o OFF do B9, em especial a referência a Fachin e a expressão “prestação jurisdicional”. A transcrição automática não confirma erro na fala. Nenhuma dessas tomadas está liberada como master.
+
+## B10 de 02/12 · lista tríplice do TRE-RN
+
+A pasta de origem contém apenas um MP3 identificado como B1 a B7. O B10 não consta entre os masters de dezembro. Para a versão de trabalho, Lívia apresenta e Leonardo lê o OFF. A escolha distribui a reportagem após os OFFs de Lívia no B8 e Samuel no B9. O campo de locutor está vazio.
+
+Na cabeça, identificar a vaga da classe jurista, conforme o corpo da notícia. Distinguir a votação de 2 de dezembro da escolha anterior de 7 de outubro. Manter as três advogadas e os votos divergentes na revisão. Se houver original aproveitável no acervo local, dar preferência a ele.
