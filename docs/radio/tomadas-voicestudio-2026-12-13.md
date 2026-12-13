@@ -135,3 +135,16 @@ O histórico confirma os perfis, textos de entrada e 87.13 segundos de locução
 ### Atribuição do B2 de 03/12
 
 Lívia apresenta e Leonardo lê a decisão da Terceira Câmara Cível. A pasta diária continua sem gravação e a pasta de entrega não contém o B2. O roteiro distingue o prazo de cinco dias para o banco cumprir a ordem da multa diária de R$ 300, limitada inicialmente a 30 dias. Preservar o termo “inicialmente” na edição.
+
+### B2 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 90.17 segundos de locução bruta. O Gemini conferiu apenas a equivalência dos números por extenso no texto. O reconhecimento automático do OFF 2 recuperou cinco dias, R$ 300 e 30 dias, mas divergiu em Instituto Nacional do Seguro Social e na descrição da multa diária. Conferir a frase inteira por escuta, inclusive a condição de descumprimento e o limite inicial. Verificar também a pronúncia de Câmara Cível. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `1ab46af9.wav` | 6.11 | Banco terá cinco dias para liberar acesso a benefício assistencial de pessoa com deficiência. |
+| OFF 1 | `acc3ee59.wav` | 17.35 | A terceira Câmara Cível do Tribunal de Justiça do Rio Grande do Norte confirmou uma decisão que determinou a um banco que regularize o cadastro da representação legal de uma pessoa com síndrome de Down e deficiência intelectual severa. |
+| OFF 2 | `ad10a108.wav` | 18.07 | A medida garante o acesso aos valores do benefício assistencial pago pelo Instituto Nacional do Seguro Social. O banco terá cinco dias para cumprir a determinação, sob pena de multa diária de trezentos reais, limitada inicialmente a trinta dias. |
+| OFF 3 | `6fdb15c8.wav` | 14.27 | Segundo os autos, após o falecimento da antiga curadora do beneficiário, a Justiça nomeou uma nova representante legal. Os dados foram atualizados junto ao Instituto Nacional do Seguro Social. |
+| OFF 4 | `32e4e229.wav` | 20.22 | Entretanto, divergências cadastrais internas da instituição financeira continuaram impedindo o acesso aos recursos. Ao recorrer, o banco questionou o prazo estabelecido e a aplicação da multa, alegando a necessidade de observar procedimentos administrativos internos. |
+| OFF 5 | `c3d5bdb2.wav` | 14.15 | Para o colegiado, entretanto, a natureza alimentar do benefício justifica a urgência da medida, especialmente por se tratar de recursos destinados à manutenção de uma pessoa com deficiência. |
