@@ -441,3 +441,7 @@ O histórico confirma os perfis, textos de entrada e 99.44 segundos de locução
 | OFF 5 | `3d771209.wav` | 12.47 | Como não cumpriu o prazo, a empresa foi inabilitada e o item foi declarado fracassado. A autora contestou a convocação. Alegou que não recebeu aviso prévio por e-mail e que o prazo foi insuficiente. |
 | OFF 6 | `f8329d7b.wav` | 14.39 | A empresa também afirmou que o pedido de prorrogação não foi analisado e que não teve oportunidade de recorrer. Por isso, entrou com um mandado de segurança para anular a convocação, a inabilitação e a homologação do resultado. |
 | OFF 7 | `55f31f5f.wav` | 14.15 | A autora pediu a reabertura do prazo para enviar os documentos, com aviso prévio por chat e e-mail. Pediu ainda que o município fosse impedido de realizar nova licitação ou contratar o serviço até o julgamento final da ação. |
+
+### Atribuição do B7 de 04/12
+
+Lívia apresenta e Leonardo lê a reportagem. O roteiro cita o artigo 147, mas descreve a perseguição reiterada, tipificada no artigo 147-A. Sem o inteiro teor da sentença, a versão de trabalho preserva a descrição do crime e omite a numeração. Conferir o aumento de seis para nove meses e de dez para quinze dias-multa. A indenização de R$ 5 mil por danos morais é separada da pena.
