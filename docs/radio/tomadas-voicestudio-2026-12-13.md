@@ -637,3 +637,17 @@ O histórico confirma os perfis, textos de entrada e 75.21 segundos de locução
 ### Atribuição do B5 de 08/12
 
 Lívia apresenta e Leonardo lê a notícia da Operação Persona. O Ministério Público do Rio Grande do Norte apoiou o do Maranhão. Preservar o caráter investigativo, a distribuição das prisões e a distinção entre alegações fraudulentas e ordens judiciais reais.
+
+### B5 de 08/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 98.57 segundos de locução bruta. A transcrição recuperou a Operação Persona, o apoio ao Ministério Público do Maranhão e a distribuição de duas prisões na região metropolitana de Fortaleza e uma terceira em Parnamirim. Conferir por escuta a pronúncia de Parnamirim no OFF 3 e a sequência Maranhão, Piauí e Acre no OFF 5. Os três estados citados nesse trecho correspondem aos promotores cuja identidade teria sido usada indevidamente. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `13a602a2.wav` | 10.67 | Ministério Público do Rio Grande do Norte apoia operação do Ministério Público do Maranhão contra grupo investigado por extorsões com perfis falsos de autoridades. |
+| OFF 1 | `9bd71212.wav` | 16.27 | O Ministério Público do Rio Grande do Norte prestou apoio ao Ministério Público do Maranhão durante a Operação Persona. A participação ocorreu por meio do Grupo de Atuação Especial de Combate às Organizações Criminosas. |
+| OFF 2 | `d3a92d0a.wav` | 13.23 | A operação faz parte de uma investigação iniciada em setembro deste ano para apurar a atuação de uma organização suspeita de fraudes eletrônicas, extorsões e lavagem de dinheiro. |
+| OFF 3 | `2acfab91.wav` | 12.79 | Segundo a investigação, o grupo atuava principalmente na região metropolitana de Fortaleza, onde duas pessoas foram presas, e em Parnamirim, onde ocorreu a terceira prisão. |
+| OFF 4 | `8dca227c.wav` | 10.63 | De acordo com a apuração, o grupo usava fotografias e dados oficiais de integrantes do Ministério Público para criar perfis falsos no WhatsApp. |
+| OFF 5 | `dd493ebb.wav` | 16.19 | Os investigados se passavam por promotores de Justiça do Maranhão, do Piauí e do Acre. Segundo a investigação, eles abordavam pessoas em situação de vulnerabilidade com intimidações ou promessas de benefícios sociais. |
+| OFF 6 | `6a43a1c2.wav` | 18.79 | Em uma das fraudes investigadas, as vítimas recebiam informações falsas sobre investigações, dívidas de pensão alimentícia ou mandados de prisão. Sob ameaça de prisão imediata, o grupo exigia pagamentos para supostamente suspender as ordens judiciais. |
