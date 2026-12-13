@@ -538,3 +538,16 @@ O histórico confirma os perfis, textos de entrada e 80.62 segundos de locução
 | OFF 3 | `46a62417.wav` | 13.31 | A solenidade homenageou o servidor Manassés Campos, que idealizou o espaço e foi um dos criadores da TV Justiça. Manassés também era cantor e compositor e faleceu em dois mil e vinte e três. |
 | OFF 4 | `fc183208.wav` | 16.71 | A viúva, Ana Lúcia Fernandes Campos, e o filho, Eduardo Luís Fernandes Campos, participaram da cerimônia. Ana Lúcia, que conviveu com Manassés por vinte e seis anos, agradeceu a homenagem e doou discos do artista à biblioteca do tribunal. |
 | OFF 5 | `598e5baf.wav` | 11.95 | O antigo estúdio da Coordenadoria de Comunicação Social foi recuperado. O espaço vai receber gravações do Cast vinte e um, entrevistas, reuniões e exibições de filmes. |
+
+### B12 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 89.42 segundos de locução bruta. Conferir por escuta a data de 2 de dezembro, o título do curso, o nome da entidade parceira e Marcella Alves de Vilar. O reconhecimento divergiu em nomes próprios e na data. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `7da8cd1e.wav` | 10.75 | Tribunal Regional do Trabalho participa do encerramento de curso de pré-aprendizagem para adolescentes em cumprimento de medidas socioeducativas. |
+| OFF 1 | `a68264ae.wav` | 17.95 | O Tribunal Regional do Trabalho da vigésima primeira região participou na quarta-feira, dois de dezembro, do encerramento do curso de pré-aprendizagem Aprendendo a Aprender. A participação ocorreu por meio do Programa de Combate ao Trabalho Infantil e de Estímulo à Aprendizagem. |
+| OFF 2 | `68ea3053.wav` | 17.19 | O curso foi realizado em parceria com o Instituto Estadual de Erradicação do Trabalho Infantil, Proteção e Aprendizagem do Adolescente Trabalhador. A iniciativa atendeu adolescentes e jovens em cumprimento de medidas socioeducativas de internação e semiliberdade. |
+| OFF 3 | `4880547f.wav` | 17.79 | Os participantes tiveram aulas de reforço em língua portuguesa e matemática, além de atividades sobre cidadania e inclusão digital. A proposta foi fortalecer a formação dos jovens e ampliar as oportunidades de preparação para o trabalho por meio da aprendizagem profissional. |
+| OFF 4 | `ab1cfd06.wav` | 13.15 | O encerramento teve entrega de certificados, lanche coletivo e apresentação musical. A juíza Marcella Alves de Vilar, gestora regional do Programa de Combate ao Trabalho Infantil, representou o tribunal. |
+| OFF 5 | `d3bfaf41.wav` | 12.59 | A magistrada destacou a importância de aproximar a Justiça do Trabalho de ações preventivas e de iniciativas que promovam oportunidades para adolescentes em situação de vulnerabilidade social. |
