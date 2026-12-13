@@ -259,3 +259,16 @@ O histórico confirma os perfis, textos de entrada e 97.37 segundos de locução
 ### Atribuição do B9 de 03/12
 
 Leonardo apresenta e Samuel lê a reportagem. A chamada se restringe à decisão de desbloqueio no caso concreto, pois o artigo 833 do Código de Processo Civil admite exceções. Preservar a origem dos valores, R$ 1.409 de salário e R$ 1.818,16 de seguro-desemprego, e a ausência de demonstração de fraude ou abuso.
+
+### B9 de 03/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 78.14 segundos de locução bruta. A transcrição identificou o artigo 833, mas registrou 149 e 188 no lugar de 1.409 e 1.818. O problema se repetiu nas alternativas de Samuel `4581f311.wav` (5,31 s) e `d2bda0ba.wav` (7,27 s). Conferir por escuta o OFF 2 e a dupla alternativa. Exigir correspondência com R$ 1.409 de salário e R$ 1.818,16 de seguro-desemprego. Verificar também a ressalva legal no OFF 4. Texto alternativo — Segundo o recurso, o valor do salário era de mil quatrocentos e nove reais. O outro valor vinha do seguro-desemprego. Era de mil oitocentos e dezoito reais e dezesseis centavos. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `34e96c9b.wav` | 8.63 | Justiça determina o desbloqueio de valores de salário e seguro-desemprego destinados ao sustento de duas mulheres. |
+| OFF 1 | `c5fec455.wav` | 16.71 | A segunda Câmara Cível do Tribunal de Justiça do Rio Grande do Norte reformou uma sentença da segunda Vara da Comarca de Touros. O colegiado determinou a retirada do bloqueio judicial de valores nas contas bancárias de duas executadas. |
+| OFF 2 | `26a015ae.wav` | 14.03 | No recurso, as duas mulheres alegaram que mil quatrocentos e nove reais eram provenientes de salário. Já a quantia de mil oitocentos e dezoito reais e dezesseis centavos vinha do seguro-desemprego. |
+| OFF 3 | `341b270c.wav` | 7.11 | As duas quantias eram destinadas à subsistência. O colegiado acolheu o argumento das recorrentes. |
+| OFF 4 | `03e08dbb.wav` | 15.75 | Segundo a decisão, o artigo oitocentos e trinta e três do Código de Processo Civil protege da penhora os salários e outras verbas destinadas ao sustento do devedor e de sua família, ressalvadas as exceções previstas em lei. |
+| OFF 5 | `b25eaf2c.wav` | 15.91 | A relatoria destacou que os recursos servem para custear necessidades básicas. A natureza alimentar das verbas, os baixos valores bloqueados e a ausência de demonstração de fraude ou abuso justificam a retirada da penhora. |
