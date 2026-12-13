@@ -483,3 +483,7 @@ O histórico confirma os perfis, textos de entrada e 103.72 segundos de locuçã
 ### Atribuição do B9 de 04/12
 
 Samuel apresenta e Lívia lê a reportagem. A decisão manteve a negativa de suspensão dos efeitos da demissão. Identificar o envio das mensagens como denúncia, sem identificar a aluna. O tribunal não decidiu sobre a autenticidade das capturas de tela nessa etapa.
+
+### Atribuição do B10 de 04/12
+
+Lívia apresenta e Leonardo lê o comunicado do Tribunal Regional Eleitoral. O feriado forense foi transferido de 8 para 7 de dezembro. Manter a referência à Portaria Conjunta PRES/CRE nº 15/2026 e o alcance da suspensão. O B11 identifica o TRT no corpo, apesar da indicação TRE no título do arquivo.
