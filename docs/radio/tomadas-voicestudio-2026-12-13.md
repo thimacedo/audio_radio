@@ -723,3 +723,7 @@ O histórico confirma os perfis, textos de entrada e 102.77 segundos de locuçã
 | OFF 4 | `e46ab2e6.wav` | 13.27 | A defesa questionou a legalidade das buscas pessoal e domiciliar, alegou irregularidades na preservação das provas e pediu a absolvição por falta de elementos que comprovassem o crime. |
 | OFF 5 | `cdc236a8.wav` | 15.31 | De acordo com os depoimentos dos policiais, o acusado mudou bruscamente de direção ao perceber a aproximação da viatura e tentou entrar em uma residência. Os agentes o interceptaram antes que ele entrasse no imóvel. |
 | OFF 6 | `49f14510.wav` | 17.99 | Durante a revista, os policiais encontraram uma porção de cocaína no bolso da bermuda do acusado. Para a Câmara Criminal, a reação descrita pelos agentes ultrapassou uma suspeita genérica e forneceu elementos objetivos para justificar a busca pessoal. |
+
+### Atribuição do B10 de 08/12
+
+Samuel apresenta e Lívia relata o furto em Ielmo Marinho. A condenação recai sobre o adulto. O outro envolvido tinha 17 anos à época. Não identificar o adolescente.
