@@ -513,3 +513,7 @@ O histórico confirma os perfis, textos de entrada e 57.47 segundos de locução
 | OFF 2 | `3cb6bdb0.wav` | 9.63 | Com isso, a sede do tribunal e os cartórios eleitorais do estado não estarão abertos para atendimento ao público na segunda-feira. |
 | OFF 3 | `f018bfc7.wav` | 15.59 | Nos feriados forenses, não há expediente regular nos órgãos do Poder Judiciário. Há mudanças no funcionamento de tribunais e fóruns, inclusive na contagem dos prazos processuais, conforme as normas aplicáveis. |
 | OFF 4 | `8d07e6c2.wav` | 9.07 | O feriado forense não implica, necessariamente, a suspensão das atividades do comércio e dos demais setores da sociedade. |
+
+### Atribuição do B11 de 04/12
+
+Leonardo apresenta e Samuel lê a homenagem a Manassés Campos. Usar Tribunal Regional do Trabalho da 21ª Região, conforme a abertura e o corpo, apesar de TRE no título. A solenidade ocorreu em 3 de dezembro.
