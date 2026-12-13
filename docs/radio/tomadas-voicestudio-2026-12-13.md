@@ -633,3 +633,7 @@ O histórico confirma os perfis, textos de entrada e 75.21 segundos de locução
 | OFF 4 | `bceaaae3.wav` | 10.91 | Às onze horas, Francisco Glauber Pessoa Alves vai abordar o tema Do diagnóstico à norma, a construção do Código de Ética e Conduta da Justiça Federal no Rio Grande do Norte. |
 | OFF 5 | `4aa0cd8e.wav` | 12.79 | O seminário é destinado a magistrados, servidores, estagiários e trabalhadores terceirizados do tribunal. O objetivo é promover a integração e o aprimoramento institucional da Justiça do Trabalho. |
 | OFF 6 | `61fbe5ea.wav` | 8.71 | A programação aborda questões relacionadas à ética, à integridade, à independência e à qualidade de vida no exercício da magistratura. |
+
+### Atribuição do B5 de 08/12
+
+Lívia apresenta e Leonardo lê a notícia da Operação Persona. O Ministério Público do Rio Grande do Norte apoiou o do Maranhão. Preservar o caráter investigativo, a distribuição das prisões e a distinção entre alegações fraudulentas e ordens judiciais reais.
