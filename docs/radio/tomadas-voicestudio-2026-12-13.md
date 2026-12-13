@@ -308,3 +308,7 @@ O histórico confirma os perfis, textos de entrada e 89.09 segundos de locução
 ### Atribuição do B12 de 03/12
 
 Leonardo apresenta e Samuel lê a reportagem. O B12 acompanha a homenagem na retirada dos kits em 04/12. Os B3 e B4 da pasta de 04/12 cobrem a corrida de 05/12 e seu encerramento. Manter os três registros separados. O prazo de retirada já passou, por isso identificar a data e preservar esta edição como arquivo histórico.
+
+### Atribuição do B13 de 03/12
+
+Samuel apresenta e Lívia lê o relato do segundo dia de encontro na Esmarn em 04/12. O B5 cobre a abertura. Manter a data da pasta como chave de produção e distinguir a elaboração da Carta de Natal de sua aprovação, que o roteiro não confirma.
