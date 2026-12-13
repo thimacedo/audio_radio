@@ -359,3 +359,16 @@ O histórico confirma os perfis, textos de entrada e 86.36 segundos de locução
 ### Atribuição do B2 de 04/12
 
 Leonardo apresenta e Samuel lê a reportagem sobre a pesquisa do Conselho Nacional de Justiça. Preservar o prazo de 21 de dezembro de 2026 e o alcance do estudo sobre quem exerce ou exerceu a magistratura. Manter a identificação do Departamento de Pesquisas Judiciárias.
+
+### B2 de 04/12 · fontes de montagem
+
+O histórico confirma os perfis, textos de entrada e 84.58 segundos de locução bruta. A transcrição divergiu na abertura, no ano e na descrição do público. Conferir as versões originais e as alternativas `a5a4e894.wav` (cabeça), `7bac08d7.wav` (OFF 1) e `878ec794.wav` (OFF 2). Na alternativa, o reconhecimento recuperou o dia 21 de dezembro e a inclusão de quem deixou a função, mas ainda divergiu no nome do Conselho Nacional de Justiça e em “sociodemográfico”. Usar “deste ano” somente na edição de dezembro de 2026. Textos alternativos — Conselho Nacional de Justiça pesquisa o perfil de magistradas e magistrados brasileiros. Magistrados de todo o país estão convidados a participar da nova edição da pesquisa de perfil sociodemográfico. O prazo para responder vai até o dia vinte e um de dezembro deste ano. O estudo inclui tanto quem atua na magistratura brasileira quanto quem já deixou a função. A pesquisa investiga características demográficas, sociais, acadêmicas e profissionais, além das condições de trabalho e de saúde. Aguardar escuta e montagem antes de publicar.
+
+| Bloco | WAV | Segundos | Texto enviado |
+| --- | --- | ---: | --- |
+| Cabeça | `0acdb74f.wav` | 7.19 | Conselho Nacional de Justiça promove pesquisa sobre o perfil sociodemográfico de magistrados. |
+| OFF 1 | `a2c75f18.wav` | 15.95 | Magistrados de todo o país estão convidados a participar da nova edição da Pesquisa de Perfil Sociodemográfico das Magistradas e Magistrados. O prazo para responder termina em vinte e um de dezembro de dois mil e vinte e seis. |
+| OFF 2 | `49ae3697.wav` | 14.75 | O levantamento busca conhecer as características demográficas, sociais, acadêmicas e profissionais de quem exerce ou exerceu a magistratura no Brasil. Também investiga as condições de trabalho e de saúde. |
+| OFF 3 | `f71c6676.wav` | 12.55 | Conduzida pelo Departamento de Pesquisas Judiciárias do Conselho Nacional de Justiça, a pesquisa dá continuidade aos estudos sobre a composição da magistratura brasileira. |
+| OFF 4 | `8487857f.wav` | 18.07 | Os resultados vão orientar o planejamento estratégico do Poder Judiciário e a formulação de políticas judiciárias voltadas à igualdade de gênero, à equidade racial, à acessibilidade, ao aperfeiçoamento da gestão e à saúde de magistradas e magistrados. |
+| OFF 5 | `0c29d4f2.wav` | 16.07 | O questionário inclui perguntas sobre formação acadêmica, tempo de carreira, formas de ingresso na magistratura, alcance das políticas de ações afirmativas, experiências profissionais anteriores e progressão na carreira. |
