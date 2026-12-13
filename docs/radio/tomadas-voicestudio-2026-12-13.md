@@ -201,3 +201,7 @@ O histórico confirma os perfis, textos de entrada e 78.42 segundos de locução
 | OFF 3 | `78118372.wav` | 16.99 | A iniciativa busca integrar as unidades judiciárias, incentivar a troca de experiências, valorizar boas práticas e construir, de forma coletiva, propostas para aperfeiçoar as atividades das secretarias judiciárias unificadas. |
 | OFF 4 | `28d4bdce.wav` | 12.67 | Das cinquenta e quatro secretarias existentes no estado, vinte e nove são unificadas. Neste primeiro dia, a programação começou às oito horas, com a solenidade de abertura. |
 | OFF 5 | `8595b703.wav` | 17.35 | O presidente do Tribunal de Justiça do Rio Grande do Norte, desembargador Ibanez Monteiro, participou da abertura. O magistrado destacou que a qualificação profissional é uma necessidade dos servidores e uma obrigação institucional. |
+
+### Atribuição do B6 de 03/12
+
+Leonardo apresenta e Samuel lê a reportagem. O laudo estimou os reparos em R$ 10.808,08. O roteiro não identifica esse valor como quantia fixada na condenação. Manter a distinção e atribuir ao banco a contestação da inspeção sensorial. Grafar contravergas em uma palavra.
