@@ -69,4 +69,8 @@ Um master adicional foi entregue após aprovação independente, confirmação d
 
 A retomada da síntese deve distinguir respostas binárias WAV das respostas JSON da API e confirmar o formato e a integridade antes de registrar um clipe concluído. A validação dessa distinção passou em cinco fixtures. Um clipe íntegro previamente gerado foi recuperado sem repetir a síntese, respeitando identidade, texto, voz e integridade.
 
-Foi constatada insuficiência de memória comprometida (commit) do Windows durante a execução. A mitigação permanece pendente de implementação e validação; o diagnóstico ou um teste de saúde da API não equivalem à correção do problema.
+#### Controle da pressão de memória
+
+Foi constatada insuficiência de memória comprometida (commit) do Windows durante a execução. Uma reinicialização seletiva e autorizada do renderizador da interface preservou a conexão e elevou a margem de commit de 3,20 para 6,05 GiB. Após a conclusão de um novo clipe, a pressão voltou a aumentar; a descarga seletiva do modelo pelo mecanismo oficial, entre clipes, recuperou a margem de 1,468 para 6,190 GiB e permitiu iniciar o clipe seguinte. A abordagem preserva o executor único, os artefatos já validados e o checkpoint.
+
+No ponto de verificação, quatro de onze clipes estavam válidos, sem novo erro HTTP 500. A mitigação está comprovada nesse recorte, mas não equivale à conclusão do candidato: a montagem, a auditoria independente e a liberação permanecem pendentes.
