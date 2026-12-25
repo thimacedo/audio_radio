@@ -84,3 +84,11 @@ Sete recortes adicionais passaram por rechecagem ASR: dois masters existentes pu
 A alternância de um único slot pesado entre síntese, montagem e ASR localizado permite avançar a auditoria e a conciliação durante as pausas, sem disputar memória com uma segunda síntese. Conservar os clipes aprovados e as transcrições correspondentes à versão vigente; retomar apenas o delta e tratar bloqueios pelo gate independente antes de liberar.
 
 No fechamento da retenção remanescente, duas tomadas corrigiram exclusivamente o trecho crítico, preservando dez WAVs já válidos. O ASR confirmou o numeral; apenas a URL inconclusiva exigiu uma escuta humana de 6,16 segundos, seguida de confirmação explícita, publicação, leitura remota e reconciliação da planilha. A revisão humana por janela crítica, em vez da reescuta integral ou nova síntese, permitiu concluir a entrega com o gate preservado. Os agregados passaram a 139 de 169 e 34 de 99 entregas.
+
+### Equivalência segura e custo de inferência
+
+Foi validada a recuperação de um trecho já existente cuja verbalização numérica era oficialmente equivalente, sem nova síntese. A regra de reutilização deve manter a verificação estrita de números, nomes, negações, perfil de voz e demais elementos de identidade e integridade. Casos positivos e negativos foram validados; uma divergência material não pode passar por normalização permissiva.
+
+Nas medições observadas em CPU, a inferência respondeu pela maior parcela do tempo (342–443 segundos por clipe), em contraste com a inicialização e carga de pesos (aproximadamente 5–20 segundos). Não relaxar a verificação nem iniciar concorrência pesada para compensar o tempo de inferência. Medir comparativamente qualidade e tempo somente com o slot livre e condições equivalentes.
+
+Um candidato local atingiu oito de oito clipes válidos, com gate independente ainda pendente. Ele não integra a contagem de entregas antes da aprovação, publicação e leitura remota confirmadas.
