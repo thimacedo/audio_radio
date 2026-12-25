@@ -74,3 +74,11 @@ A retomada da síntese deve distinguir respostas binárias WAV das respostas JSO
 Foi constatada insuficiência de memória comprometida (commit) do Windows durante a execução. Uma reinicialização seletiva e autorizada do renderizador da interface preservou a conexão e elevou a margem de commit de 3,20 para 6,05 GiB. Após a conclusão de um novo clipe, a pressão voltou a aumentar; a descarga seletiva do modelo pelo mecanismo oficial, entre clipes, recuperou a margem de 1,468 para 6,190 GiB e permitiu iniciar o clipe seguinte. A abordagem preserva o executor único, os artefatos já validados e o checkpoint.
 
 No ponto de verificação, quatro de onze clipes estavam válidos, sem novo erro HTTP 500. A mitigação está comprovada nesse recorte, mas não equivale à conclusão do candidato: a montagem, a auditoria independente e a liberação permanecem pendentes.
+
+### Alternância do slot e resultados verificados
+
+A rodada completou 17 de 17 clipes válidos, dos quais 11 foram produzidos na retomada, e montou dois masters. Um foi aprovado e entregue com tamanho, checksum remoto e status reconciliados; o outro ficou retido para correção localizada de uma URL. Não se deve reemitir o master inteiro por uma divergência pontual.
+
+Sete recortes adicionais passaram por rechecagem ASR: dois masters existentes puderam ter o status reconciliado sem novo envio, e um permaneceu retido. Os dois recortes de acompanhamento passaram a 138 de 169 e 34 de 99 entregas, respectivamente.
+
+A alternância de um único slot pesado entre síntese, montagem e ASR localizado permite avançar a auditoria e a conciliação durante as pausas, sem disputar memória com uma segunda síntese. Conservar os clipes aprovados e as transcrições correspondentes à versão vigente; retomar apenas o delta e tratar bloqueios pelo gate independente antes de liberar.
