@@ -1,0 +1,49 @@
+# Orquestração incremental de boletins e economia de contexto
+
+## Papel e escopo
+
+Este documento descreve o protocolo de operação validado em uma retomada real do pipeline de boletins. Não contém arquivos de áudio, roteiros, identificadores do acervo, credenciais, caminhos locais, logs brutos ou dados pessoais. Os registros operacionais detalhados permanecem no ambiente autorizado de produção.
+
+## Distribuição de funções
+
+| Função | Responsabilidade |
+|---|---|
+| Gerenciamento | Reconciliar checkpoints, manter a fila e decidir a próxima ação. |
+| Executor/editor | Sintetizar ou montar somente o que ainda falta, em uma única execução pesada. |
+| Auditoria independente | Conferir cada candidato por identidade, conteúdo, integridade, níveis e decodificação; reduzir escutas a casos críticos inconclusivos. |
+| RH operacional | Medir capacidade, produtividade, retrabalho e causas de bloqueio; dividir lotes disjuntos; evitar concorrência pela memória. |
+| Otimização | Medir ganhos e validar mudanças em ambiente isolado. |
+| Entrega | Publicar somente após gate aprovado, conferir a leitura remota e reconciliar a linha correspondente. |
+
+Papéis não exigem processos ou modelos permanentemente ativos. São acionados por novos candidatos, mudanças reais de estado ou exceções.
+
+## Redução de tokens sem perda de qualidade
+
+1. Usar identidade estável de item (programa, data, número, fonte e hash) e versão de cada artefato.
+2. Ler o checkpoint e a lista de gates por delta; reaproveitar transcrição, resumo, hash e recibo quando a versão não mudou.
+3. Executar deterministamente checks de existência, tamanho, hash, duração, níveis e decodificação. Encaminhar aos agentes apenas os novos itens e as divergências relevantes.
+4. Auditar lotes disjuntos de até cinco candidatos, sem extrapolar aprovação de uma amostra para o lote.
+5. Comparar nomes, valores, datas, negações, atribuições e termos críticos com a fonte somente quando necessário. Rechecar janelas específicas antes de reemitir áudio.
+6. Se o resultado estiver íntegro, não regravar. Se uma divergência for comprovada, corrigir exclusivamente o trecho afetado, preservar versões anteriores e auditar novamente o master alterado.
+7. Registrar deltas compactos; não repetir logs, transcrições, instruções ou métricas estáveis. Se não houver novidade, encerrar silenciosamente.
+8. Não inferir consumo ou economia de tokens. Registrar valores apenas quando a ferramenta os expuser.
+
+## Controle de execução e processos órfãos
+
+- Verificar PID do lock, árvore de processo, data de criação, sinais de progresso e dono da porta do serviço.
+- Distinguir o wrapper de ambiente Python de seu processo filho e o sidecar de síntese de uma segunda execução.
+- Um executor cujo processo pai terminou não é automaticamente um zumbi: se está avançando e pertence ao escopo, preservá-lo.
+- Finalizar somente processos comprovadamente órfãos, inativos ou fora do escopo, sem interromper serviço necessário ou trabalho válido.
+- Limitar a um executor pesado; iniciar outra síntese apenas após liberação do slot e verificação do checkpoint.
+
+## Critérios de liberação
+
+O gate técnico **não substitui** o editorial. Ambos precisam passar. A entrega somente é considerada concluída com confirmação de identidade, integridade, tamanho e, quando disponível, checksum remoto, seguida de atualização de status na linha correta, mantendo intocadas as células de fonte e as demais informações.
+
+## Evidência inicial e limites
+
+Em 25/12/2026, a coordenação recuperou um executor existente, preservou seus processos legítimos, reconcilou checkpoints e executou uma auditoria independente de novos candidatos. Dois masters foram publicados no destino oficial com tamanho e SHA-256 remoto correspondentes ao local; as duas linhas foram reconciliadas sem criar duplicatas nos envios verificados. Casos com divergências críticas permaneceram retidos.
+
+A meta de aprovação na primeira passagem é de pelo menos 90%, com zero divergências críticas, 100% de decodificação e de leitura remota após a entrega. O ganho final de produtividade depende do lote completo e de medição comparável. Ainda não há medição confiável do consumo efetivo de tokens; não se declara porcentagem de economia.
+
+As versões do executor permanecem em avaliação. Não consolidar ou substituir o pipeline até comprovar equivalência e ganhos no lote integral. Documentar alterações de maneira incremental, sem expor dados do acervo.
