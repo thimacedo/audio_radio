@@ -54,3 +54,11 @@ As versões do executor permanecem em avaliação. Não consolidar ou substituir
 Foi implementado um utilitário local independente do executor, de leitura por padrão e persistência atômica somente mediante opção explícita. Resume o checkpoint, gate, recibos e log incremental por identidade/hash e offset, evitando ler roteiros ou transcrições na verificação rotineira.
 
 Quatro testes automatizados passaram: entrada inalterada, alteração real sem duplicação, registro parcial sem sobrescrever estado válido e truncamento de log. No ambiente real, inicializou o estado e uma segunda leitura consecutiva produziu **zero deltas e zero releituras dos metadados**, sem novas sínteses ou transcrições. Este ganho observado é de operações de leitura; economia percentual de tokens permanece não mensurada.
+
+### Retomada isolada após falha de armazenamento
+
+Em caso de falha de I/O ou volume sinalizado para reparo, interromper novos trabalhos no volume afetado. Preservar originais e não iniciar reparos ou testes intensivos antes da proteção dos dados. Preparar um domínio de execução independente em armazenamento saudável e validar capacidade, saúde, código, dependências, roteiros e assets por hash; conferir que os destinos de escrita não apontam para o volume afetado. Confirmar o serviço de síntese e a ausência de executor concorrente. Recuperar clipes anteriores apenas por correspondência de identidade, texto, voz e integridade. Persistir lock, checkpoint e log local; parar em nova falha. A retomada não equivale à aprovação ou entrega do master.
+
+Validação inicial: a preparação isolada verificou 18 arquivos, recuperou um clipe íntegro do histórico de síntese e iniciou um único executor para dois candidatos pendentes, sem acessar o volume degradado. A auditoria e a publicação ainda dependem de gates independentes. Em paralelo, cinco masters já existentes tiveram hashes remotos confirmados; continuam retidos por questões editoriais e não devem ser regravados integralmente. Duas fontes indisponíveis foram classificadas como bloqueadas, sem substituição presumida.
+
+Quando o operador solicitar parecer periódico, relatar deltas de produção, quantidade entregue/pendente, estado do executor e bloqueios. Se não houver mudança, informar explicitamente; ainda assim evitar novas leituras do material inalterado.
