@@ -62,3 +62,11 @@ Em caso de falha de I/O ou volume sinalizado para reparo, interromper novos trab
 Validação inicial: a preparação isolada verificou 18 arquivos, recuperou um clipe íntegro do histórico de síntese e iniciou um único executor para dois candidatos pendentes, sem acessar o volume degradado. A auditoria e a publicação ainda dependem de gates independentes. Em paralelo, cinco masters já existentes tiveram hashes remotos confirmados; continuam retidos por questões editoriais e não devem ser regravados integralmente. Duas fontes indisponíveis foram classificadas como bloqueadas, sem substituição presumida.
 
 Quando o operador solicitar parecer periódico, relatar deltas de produção, quantidade entregue/pendente, estado do executor e bloqueios. Se não houver mudança, informar explicitamente; ainda assim evitar novas leituras do material inalterado.
+
+### Evolução da retomada
+
+Um master adicional foi entregue após aprovação independente, confirmação de tamanho e checksum remoto e reconciliação do status na planilha. O agregado do recorte acompanhado passou a 137 de 169 entregas, com 32 pendentes.
+
+A retomada da síntese deve distinguir respostas binárias WAV das respostas JSON da API e confirmar o formato e a integridade antes de registrar um clipe concluído. A validação dessa distinção passou em cinco fixtures. Um clipe íntegro previamente gerado foi recuperado sem repetir a síntese, respeitando identidade, texto, voz e integridade.
+
+Foi constatada insuficiência de memória comprometida (commit) do Windows durante a execução. A mitigação permanece pendente de implementação e validação; o diagnóstico ou um teste de saúde da API não equivalem à correção do problema.
