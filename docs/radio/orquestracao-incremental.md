@@ -92,3 +92,9 @@ Foi validada a recuperação de um trecho já existente cuja verbalização num�
 Nas medições observadas em CPU, a inferência respondeu pela maior parcela do tempo (342–443 segundos por clipe), em contraste com a inicialização e carga de pesos (aproximadamente 5–20 segundos). Não relaxar a verificação nem iniciar concorrência pesada para compensar o tempo de inferência. Medir comparativamente qualidade e tempo somente com o slot livre e condições equivalentes.
 
 Um candidato local atingiu oito de oito clipes válidos, com gate independente ainda pendente. Ele não integra a contagem de entregas antes da aprovação, publicação e leitura remota confirmadas.
+
+### Recuperação incremental e validações isoladas
+
+Após as verificações estritas de identidade e proveniência, duas entregas adicionais foram confirmadas por leitura remota. Em uma delas, a recuperação preservou oito de dez clipes válidos e exigiu somente duas novas sínteses. O limite de segurança interrompeu a execução sob pressão de memória; uma reinicialização seletiva da interface, explicitamente autorizada, preservou os demais processos e elevou a margem de commit de 4,91 para 7,21 GiB. A retomada foi então validada. Uma pausa adicional entre masters foi testada isoladamente, ainda sem validação em produção.
+
+Um modelo ASR Small oficial foi instalado em ambiente cloud e validado apenas com uma amostra sintética offline de 10,42 segundos: a inferência levou 1,89 segundo, além do carregamento do modelo. Esse ensaio não constitui aprovação para transferir recortes ou processar conteúdo do acervo; tal uso permanece pendente de consentimento explícito.
