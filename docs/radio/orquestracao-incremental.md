@@ -116,3 +116,11 @@ A revisão pontual de outro master preservou dez clipes e corrigiu duas frases, 
 O carregamento antecipado dos componentes de reconhecimento e montagem foi substituído por carregamento somente quando necessário. No ensaio isolado de importação, a memória privada do processo passou de 209,72 para 21,44 MiB, uma redução de 188,28 MiB (89,8%) nesse processo, não no computador como um todo. A análise estrutural e a verificação prévia passaram, e o limite original de segurança permaneceu intacto.
 
 A expansão controlada para um único master candidato a 16 passos foi retomada em produção, com 6,321 GiB de margem de commit e 8,072 GiB de RAM disponível antes da requisição. Os três pilotos aprovados foram preservados, sem reiniciar aplicativos. O candidato ainda depende de conclusão e gate integral. Uma reconciliação adicional de master existente foi confirmada por leitura remota; os agregados chegaram a 142 de 169 e 41 de 99 entregas, com uma entrega adicional na janela. O master que exige escuta crítica permanece retido.
+
+### Avaliação integral da configuração reduzida
+
+A primeira versão de um master candidato utilizou 11 clipes a 16 passos: 1.952,88 segundos de síntese para 129,745 segundos úteis de voz (RTF 15,052). A revisão exigiu uma única substituição a 32 passos, com 300,79 segundos de síntese para 10,907 segundos de voz em lugar do clipe de 8,828 segundos. Preservaram-se os dez clipes válidos e a versão anterior; a expressão de horário foi ajustada à verbalização oficial. A segunda versão obteve aprovação integral independente, mas aguarda autorização de envio e não conta como entrega.
+
+Com o retrabalho, o tempo acumulado de síntese foi 2.253,67 segundos (37 minutos e 34 segundos) para 131,824 segundos úteis de voz (RTF 17,096). Em comparação observacional com dois masters anteriores a 32 passos (RTF 33,09 e 25,72), as reduções foram de aproximadamente 48,3% e 33,5%, respectivamente. Não se trata de teste causal controlado: voz, conteúdo e condições variam. Pausas, ASR e montagem devem ser medidos separadamente do tempo de síntese.
+
+O candidato seguinte está em execução com configuração mista por risco editorial: sete clipes a 24 passos e três a 32. A qualidade e o tempo dessa combinação ainda dependem da conclusão e do gate independente; a configuração global permanece inalterada.
