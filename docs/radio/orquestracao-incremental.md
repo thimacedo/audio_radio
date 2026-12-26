@@ -156,3 +156,33 @@ O próximo master iniciou a síntese em paralelo à conferência de publicação
 Uma reinicialização seletiva e autorizada do renderizador elevou a margem de commit de 0,886 para 8,803 GiB, preservando o processo principal e o executor de conexão; o serviço de síntese já estava indisponível antes dessa ação. O fechamento normal de uma janela de navegador não essencial recuperou 0,591 GiB de margem de commit, 0,408 GiB de RAM disponível e reduziu a memória privada do navegador em 644 MiB. Processos residuais não identificados como zumbis foram preservados; não houve encerramento integral do navegador nem reinício do computador. As medições são instantâneas e não equivalem a ganho de throughput comprovado.
 
 A correção do leitor incremental de recibos foi validada em oito de oito testes. O inventário reconciliado passou de 66 para 71 recibos; os cinco adicionais já haviam sido contabilizados nos indicadores de entregas, portanto não geraram nova baixa. Após persistir o estado, uma nova consulta retornou zero deltas e nenhuma releitura. A verificação operou apenas no volume de trabalho autorizado, preservando os demais volumes.
+
+## Governança de projetos e efetividade dos agentes
+
+**Política operacional em aplicação; metas iniciais provisórias.** Aplicável a agentes de software e tarefas, não a pessoas. Adotar Kanban com ciclos curtos de revisão (Scrum enxuto): fila priorizada, preparação, execução, gate, publicação e concluído; bloqueados ficam visíveis com causa, responsável, evidência e próxima ação. Limitar o trabalho em andamento a um único executor pesado de síntese (WIP = 1). Preparar o próximo item e executar auditoria/publicação leves e independentes quando não disputarem o slot. Priorizar o lote corrente de dezembro; a reconciliação de novembro permanece suspensa até concluí-lo.
+
+### Indicadores e metas iniciais
+
+| Função | Resultado controlável e SLA inicial ajustável |
+|---|---|
+| Produção/fila | Master candidato verificável; ciclo ativo alvo de 40–60 min por novo master, medido sem esperas externas. |
+| Gate/publicação | Decisão independente em 10–15 min quando as provas estão disponíveis; publicação somente autorizada e com readback. |
+| Coordenação | Próxima ação ou classificação de bloqueio em até 30 min após detecção, sem presumir que o problema foi resolvido. |
+| Otimização | Experimento isolado, resultado e ganho medidos com comparação válida; hipótese não conta como entrega. |
+| RH operacional | Scorecard por marco, documentação e verificação, sem dupla contagem. |
+| Reconciliação de novembro | N/A durante a pausa planejada; reativar depois da prioridade de dezembro. |
+
+O painel registra entregas únicas por recibo e leitura remota confirmados, throughput por hora (novas entregas e reconciliações discriminadas), ciclo ativo por etapa, aprovação na primeira passagem, retrabalho, bloqueios por causa e cobertura de readback. Tokens não observados permanecem N/D. Comparar tarefas equivalentes e ajustar os SLAs após medir, sem trocar qualidade por velocidade. Acompanhar inícios, pausas e retomadas separadamente.
+
+### Scorecard por tarefa controlável
+
+| Nota | Critério |
+|---|---|
+| Verde (2) | Objetivo entregue dentro do SLA aplicável, evidência verificável e nenhuma falha material do processo. |
+| Amarelo (1) | Marco parcial ou alerta/bloqueio controlável devidamente registrado ao encerrar a janela de avaliação. |
+| Vermelho (0) | Falta evitável de evidência, repetição sem progresso, duplicação ou violação de gate. Incidente crítico exige pausa imediata. |
+| N/A | Standby planejado, indisponibilidade externa, dependência de autorização ou retenção legítima do gate; sem penalidade. |
+
+Durante execução ainda inacabada, registrar status e evidência disponível, sem atribuir nota antecipadamente. Dois verdes consecutivos em tarefas comparáveis dão prioridade e autonomia operacional no próximo lote, sem relaxar o gate. Um vermelho pede diagnóstico, correção do procedimento e teste; dois vermelhos consecutivos por causas controláveis justificam restrição de autonomia ou reatribuição da tarefa. Encerrar somente tarefas órfãs ou processos zumbis comprovados, preservando os resultados válidos e dependências. Não criar ranking artificial, penalizar a espera legítima ou contabilizar a mesma entrega em mais de um papel.
+
+A aplicação inicial distingue estados: um master em execução, auditoria aguardando insumos, reconciliação suspensa por prioridade, otimização com testes e ganho de memória verificados, e RH com documentação por marco. Os trabalhos em curso não receberam pontuação de fechamento. A revisão horária usa somente deltas, evidência de resultado e exceções.
