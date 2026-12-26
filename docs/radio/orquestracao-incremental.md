@@ -110,3 +110,9 @@ Em paralelo, seis recortes ASR locais foram processados em menos de 20 segundos 
 Dois pilotos adicionais com 16 passos, em perfis de voz distintos, geraram 6,429 segundos de áudio em 134,22 segundos (RTF 20,88) e 8,548 segundos em 141,504 segundos (RTF 16,55). A verificação independente aprovou fatos, negações e compatibilidade das métricas acústicas nos dois recortes. Esses resultados não demonstram audição humana ou identidade biométrica, nem permitem estimar redução percentual em relação a uma referência não medida para cada voz. Ao todo, três pilotos foram aprovados; a expansão controlada para um master candidato depende da disponibilidade de memória e da auditoria integral, sem alteração global da configuração.
 
 A revisão pontual de outro master preservou dez clipes e corrigiu duas frases, mas a divergência permaneceu. Portanto, a versão revisada segue retida, com escuta humana solicitada. Nenhuma entrega adicional foi contabilizada nessa rodada.
+
+### Carregamento sob demanda e retomada controlada
+
+O carregamento antecipado dos componentes de reconhecimento e montagem foi substituído por carregamento somente quando necessário. No ensaio isolado de importação, a memória privada do processo passou de 209,72 para 21,44 MiB, uma redução de 188,28 MiB (89,8%) nesse processo, não no computador como um todo. A análise estrutural e a verificação prévia passaram, e o limite original de segurança permaneceu intacto.
+
+A expansão controlada para um único master candidato a 16 passos foi retomada em produção, com 6,321 GiB de margem de commit e 8,072 GiB de RAM disponível antes da requisição. Os três pilotos aprovados foram preservados, sem reiniciar aplicativos. O candidato ainda depende de conclusão e gate integral. Uma reconciliação adicional de master existente foi confirmada por leitura remota; os agregados chegaram a 142 de 169 e 41 de 99 entregas, com uma entrega adicional na janela. O master que exige escuta crítica permanece retido.
