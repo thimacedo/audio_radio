@@ -1,7 +1,6 @@
 # Manual operacional de edição de programas da rádio
 
-**Versão:** 0.1 (levantamento inicial)  
-**Situação:** documentação de referência, sujeita à validação do produtor técnico/editor.  
+**Situação:** manual de referência com registros operacionais verificados e recomendações, sujeitos a nova conferência antes de execução.  
 **Escopo:** produção e pós-produção de programas da Rádio Justiça Potiguar.  
 **Responsável funcional:** produção técnica e edição.
 
@@ -14,6 +13,8 @@ Este manual distingue **procedimentos recomendados** de **procedimentos efetivam
 3. [Controle de qualidade e publicação](qualidade-publicacao.md)
 4. [Contingências e rastreabilidade](contingencias.md)
 5. [Inventário e validação do processo real](inventario-validacao.md)
+6. [Orquestração incremental, resultados e controles](orquestracao-incremental.md)
+7. [Guia de retomada para novas IAs](../../START_HERE.md)
 
 ## Princípios
 - Preservar o original: nunca editar destrutivamente a única cópia.
@@ -24,4 +25,4 @@ Este manual distingue **procedimentos recomendados** de **procedimentos efetivam
 - Nenhuma automação substitui escuta crítica ou aprovação humana.
 
 ## Estado de implantação
-O repositório contém um aplicativo inicial com instruções de Node.js e chave Gemini no README principal. Não foi comprovada, nesta revisão, uma integração operacional entre o aplicativo e as rotinas de edição. Os documentos abaixo são uma base operacional para posterior validação em campo.
+Este repositório é de documentação, não um aplicativo Node.js ou de Google AI Studio. O código operacional está em [agente_radio](https://github.com/thimacedo/agente_radio). A [orquestração incremental](orquestracao-incremental.md) registra controles testados e resultados agregados; a configuração local, os insumos e os recibos privados devem ser verificados na estação autorizada. Nenhum resultado histórico autoriza uma nova escrita ou substituição.

@@ -4,6 +4,12 @@ Repositório de **documentação, especificações e registros de produção** d
 
 Este repositório reúne orientações editoriais e técnicas, conferências, atribuições de locução e registros de acompanhamento da produção. Ele **não deve ser confundido** com um aplicativo do Google AI Studio nem com o repositório de execução do pipeline de áudio.
 
+## Comece aqui
+
+- **[START_HERE.md](START_HERE.md)**: guia de retomada para operador ou nova IA; pré-requisitos, controle de fila, validação e limites do que está versionado.
+- **[AGENTS.md](AGENTS.md)**: instruções de segurança e delegação para agentes.
+- **[Orquestração incremental](docs/radio/orquestracao-incremental.md)**: registros agregados verificados, não estado vivo da produção.
+
 ## Onde encontrar as informações
 
 - **[`docs/radio/`](docs/radio/)**: documentação e registros da operação da rádio, incluindo conferências e atribuições de locução.
