@@ -9,6 +9,8 @@
 - [Guardas portáteis](https://github.com/thimacedo/agente_radio/tree/main/tools/portable_guards) e [handoff portátil](https://github.com/thimacedo/agente_radio/tree/main/tools/portable_handoff): verificação local de metadados, retomada e reconciliação, com testes isolados em fixtures sintéticas. Não são publicadores, executores de síntese nem adaptadores de produção.
 - [README operacional](https://github.com/thimacedo/agente_radio/blob/main/README.md), [wrapper de desenvolvimento](https://github.com/thimacedo/agente_radio/blob/main/dev.ps1) e [montagem de jornais](https://github.com/thimacedo/agente_radio/blob/main/scripts_pipeline/montagem_jornais.py) são entradas versionadas; confira a versão, os argumentos e as dependências reais. Não presuma que um script experimental ou runner local esteja versionado.
 
+- [Kit portátil opcional de fontes públicas, mídia e referências](https://github.com/thimacedo/agente_radio/tree/main/tools/open_source_toolkit): ferramentas leves para consultas brasileiras, pesquisa, ABNT e diagnóstico Lua somente leitura. Não constitui etapa obrigatória da produção, não instala dependências nem inicia a fila; use somente quando a tarefa justificar.
+
 ## 2. Pré-requisitos e início seguro
 
 1. Obtenha acesso autorizado à estação de execução Windows/PowerShell (ou ambiente compatível explicitamente validado), ao checkout operacional, ao VoiceStudio local, aos arquivos de origem, aos assets oficiais e ao Drive/planilha autorizados. A disponibilidade de um conector não prova acesso ao áudio local, à voz correta nem à publicação.
